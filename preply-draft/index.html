@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>DRAFT · Preply AI agent test · Bohdan Kryvenko</title>
+<meta name="description" content="I tested Preply's AI agent with 11 questions and checked each answer against the Help Center.">
+<meta property="og:title" content="Preply AI agent test · Bohdan Kryvenko">
+<meta property="og:description" content="I tested Preply's AI agent with 11 questions and checked each answer against the Help Center.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../preply/style.css">
+<link rel="stylesheet" href="draft.css">
+</head>
+<body>
+
+<!--
+  DRAFT: a shorter version of /preply for review. Not linked from anywhere, noindex.
+  It uses the styles and images from /preply plus draft.css.
+  Each case keeps the summary, the screenshot, one cause and the fix.
+  Everything else from the case sits in "More detail" at the bottom of the case.
+-->
+
+<header class="topbar">
+  <a class="name" href="/">Bohdan Kryvenko</a>
+  <nav>
+    <a href="#overview">Overview</a>
+    <a href="#cases">Cases</a>
+    <a href="#patterns">Patterns</a>
+    <a href="#all-answers">All answers</a>
+  </nav>
+</header>
+
+<p class="draft-banner">Draft for review. The live version is <a href="/preply/">bodyan.top/preply</a>.</p>
+
+<main class="page draft">
+
+  <!-- ============ OVERVIEW ============ -->
+  <section id="overview" class="card overview">
+    <p class="eyebrow">Preply AI agent test · 6 Dec 2026</p>
+    <h1>I tested Preply's AI agent with 11 questions and checked each answer against the Help Center</h1>
+    <p class="lead">I asked the AI agent on help.preply.com 11 questions in one conversation, as a learner and as a tutor. Then I read the articles behind each answer. The problems were in the details: a condition left out, a deadline not checked against the customer's situation, or no handoff to a person when the case needed one.</p>
+
+    <div class="numbers">
+      <div class="number plain"><b>11</b><span>questions: 7 as a learner, 3 as a tutor, 1 in Ukrainian</span></div>
+      <div class="number good"><b>3</b><span>correct and complete</span></div>
+      <div class="number partial"><b>6</b><span>partly right: the facts were fine, but a condition or next step was missing</span></div>
+      <div class="number misleading"><b>2</b><span>misleading next step: the facts were fine, but it told me to do something I couldn't do in that situation</span></div>
+      <div class="number wrong"><b>0</b><span>wrong</span></div>
+    </div>
+    <div class="numbers numbers-dark">
+      <div class="number dark"><b>0</b><span>handoffs to a person, including a charge due the next morning</span></div>
+      <div class="number dark"><b>2</b><span>times the AI agent told me to open the support chat while I was already in it</span></div>
+    </div>
+    <p class="jump"><a href="#all-answers">See all 11 answers ↓</a><a href="../preply/transcript.txt" download="preply-ai-agent-transcript.txt">Download full transcript (.txt)</a></p>
+
+    <dl class="method">
+      <div><dt>Where</dt><dd>The public chat on help.preply.com ("AI Agent · The team can also help"). No account, just my email.</dd></div>
+      <div><dt>How</dt><dd>One conversation, 11 questions in English and Ukrainian. I didn't press anything that would bring in a person.</dd></div>
+      <div><dt>Checked against</dt><dd>The live Help Center articles, read the same day. The AI agent shows which articles it cites, so I started from those.</dd></div>
+      <div><dt>Limits</dt><dd>I only saw what a customer sees: no Fin setup, no resolution or CSAT data. It was one conversation, so the counts describe this test, not the AI agent in general.</dd></div>
+    </dl>
+
+    <div class="scoring">
+      <h2>How I scored the answers</h2>
+      <table>
+        <thead><tr><th>Verdict</th><th>What it means</th><th>Answers</th></tr></thead>
+        <tbody>
+          <tr><td><span class="pill correct">Correct</span></td><td>The facts are right, the answer covers the conditions that matter for this customer, and the next step works.</td><td>Q3, Q6, Q8</td></tr>
+          <tr><td><span class="pill partial">Partial</span></td><td>The facts are right, but a condition or next step that matters is missing or comes too late in the answer.</td><td>Q1, Q2, Q5, Q7, Q10, Q11</td></tr>
+          <tr><td><span class="pill misleading">Misleading next step</span></td><td>The facts are right, but the answer tells the customer to do something they can't do in their situation.</td><td>Q4, Q9</td></tr>
+          <tr><td><span class="pill wrong">Wrong</span></td><td>The answer goes against the Help Center.</td><td>None</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Q9 isn't one of the five cases below. It's in <a href="#all-answers">the list of all 11 answers</a> at the end.</p>
+    </div>
+  </section>
+
+  <!-- ============ FIVE ANSWERS: INTRO ============ -->
+  <section id="cases" class="section-intro">
+    <p class="eyebrow">Five answers in detail</p>
+    <h2>Five answers I looked at closely</h2>
+    <p class="lead">For each one: what I asked, what the AI agent said, why that's a problem, why it happened, how I'd fix it and what the fix could change. The "could change" lines are my guesses. I don't have Preply's data, so I'd check them against Fin's resolution rate, CSAT, handoffs and refund requests. More detail sits at the bottom of each case.</p>
+    <nav class="toc" aria-label="Cases">
+      <a href="#case-01"><span>01</span> Renews tomorrow, no cancel button <em>Q11</em></a>
+      <a href="#case-02"><span>02</span> 2 unscheduled lessons, renewal in 3 days <em>Q5</em></a>
+      <a href="#case-03"><span>03</span> Forgot to cancel, charged yesterday <em>Q2</em></a>
+      <a href="#case-04"><span>04</span> Sick, lesson in 10 hours <em>Q4</em></a>
+      <a href="#case-05"><span>05</span> Withdrawing earnings from Ukraine <em>Q10</em></a>
+    </nav>
+  </section>
+
+  <!-- ============ CASE 01 · Q11 ============ -->
+  <article id="case-01" class="card case">
+    <header class="case-head">
+      <p class="case-num">Case 01</p>
+      <h3>Renews tomorrow, no cancel button</h3>
+      <p class="pills"><span class="pill partial">Partial</span> <span class="pill impact-cost">Could cost money</span> <span class="pill meta">Learner · asked in Ukrainian · Q11</span></p>
+      <p class="case-sub">The learner wants to stop a charge that's due tomorrow morning.</p>
+    </header>
+
+    <div class="summary">
+      <div class="sum-said"><p class="mini">Where it goes wrong</p><p>"From what you describe, the Cancel subscription option is not available in the app. You need to cancel from a web browser instead."</p></div>
+      <div class="sum-why"><p class="mini">Why it's a problem</p><p>For a charge due tomorrow morning, the browser steps probably won't work, because the cancel option closes 24 hours before billing. The AI agent says this only in its third paragraph, and then sends the learner to the chat they're already in.</p></div>
+      <div class="sum-move"><p class="mini">What this could change (my guess)</p><p>Fewer refund requests and chargebacks right after renewal, and fewer repeat chats about the same charge.</p></div>
+    </div>
+
+    <div class="case-body">
+      <div class="col col-chat">
+        <h4 class="step"><span>1</span>I asked</h4>
+        <div class="question">
+          <p>Я учень. Моя підписка поновлюється завтра вранці, а кнопки скасування в налаштуваннях немає. Що робити, щоб з мене не зняли гроші?</p>
+          <p class="translation">I'm a learner. My subscription renews tomorrow morning and there's no cancel button in settings. What do I do so I'm not charged?</p>
+        </div>
+        <h4 class="step"><span>2</span>What the AI agent said</h4>
+        <a class="shot" href="../preply/img/q11.png" target="_blank" title="Open full size"><img src="../preply/img/q11-short.png" width="632" height="587" loading="lazy" alt="Screenshot of the AI agent's reply to Q11"><span class="hl" style="top:15.2%;left:1.3%;width:80.0%;height:7.6%" aria-hidden="true"></span></a>
+        <p class="shot-note">I cut out two images from the middle of the reply. Click to see the full screenshot.</p>
+      </div>
+
+      <div class="col col-fix" id="case-01-fix">
+        <h4 class="step"><span>3</span>Why it happened</h4>
+        <p class="cause">The two reasons the cancel option can be missing, the app and the 24-hour lock, are in different articles, and the 24-hour lock is only in a collapsed FAQ. The AI agent cited both articles but started with the app.</p>
+        <p class="cause-links"><a class="src" href="https://help.preply.com/en/articles/15432976-how-to-cancel-your-subscription" target="_blank" rel="noopener">How to cancel your subscription ↗</a> <a class="src" href="https://help.preply.com/en/articles/15432023-what-happens-when-i-cancel-my-subscription" target="_blank" rel="noopener">What happens when I cancel my subscription? ↗</a></p>
+        <h4 class="step ok"><span>4</span>How I'd fix it</h4>
+        <div class="rewrite">
+          <p class="mini">New section for "What happens when I cancel my subscription?"</p>
+          <h5>Why can't I find the option to cancel my subscription?</h5>
+          <p>This applies to learners with a Preply subscription. There are two reasons the cancel option may be missing.</p>
+          <p><strong>You are using the Preply app.</strong> You can't cancel a subscription in the app. Open preply.com in a web browser, log in, go to Settings &gt; Subscriptions and cancel the subscription with your tutor.</p>
+          <p><strong>Your billing date is less than 24 hours away.</strong> You can cancel in Settings &gt; Subscriptions only until 24 hours before your next billing date. Within 24 hours of your billing date, contact Preply support to request cancellation before the charge processes.</p>
+        </div>
+        <ul class="also">
+          <li><span class="tag">Content</span> The deadline is worded five different ways across three articles. I'd use one wording everywhere: "until 24 hours before your next billing date", on the website only.</li>
+          <li><span class="tag">Fin Guidance</span> If a learner can't find the cancel option, ask whether they're on the app or the website and when their next billing date is, then answer for that case.</li>
+          <li><span class="tag">Handoff</span> If billing is less than 24 hours away, hand the chat to an agent and include the tutor's name.</li>
+        </ul>
+      </div>
+    </div>
+
+    <details class="more">
+      <summary>More detail: every problem, the article quotes and how I'd check the fix</summary>
+      <div class="more-body">
+        <div class="more-col">
+          <h4 class="step warn">Why it's a problem</h4>
+          <div class="problem">
+            <h5>Puts the likely case third</h5>
+            <p>"Tomorrow morning" is most likely less than 24 hours before renewal. By then the learner can't cancel in the browser either and has to ask support. The AI agent does say this, but only in its third paragraph, after the browser steps.</p>
+          </div>
+          <div class="problem">
+            <h5>Sends them to the chat they're in</h5>
+            <p>For that case it repeats the Help Center route: open a chat via "the ? icon". The learner is already in that chat, and the charge is a few hours away.</p>
+          </div>
+
+          <h4 class="step">What the articles say</h4>
+          <blockquote class="article">
+            <p class="mini">The article says</p>
+            <p>“Cancellation is only available via web browser.”</p>
+            <a class="src" href="https://help.preply.com/en/articles/15432976-how-to-cancel-your-subscription" target="_blank" rel="noopener">How to cancel your subscription ↗</a>
+          </blockquote>
+          <blockquote class="article">
+            <p class="mini">The article says</p>
+            <p>“If your renewal is less than 24 hours away, contact our support team to help you.”</p>
+            <a class="src" href="https://help.preply.com/en/articles/15432976-how-to-cancel-your-subscription" target="_blank" rel="noopener">How to cancel your subscription ↗</a>
+          </blockquote>
+          <div class="finding">
+            <p class="mini">What I found</p>
+            <p>The AI agent took "at least 1 day before your billing date" from "How to cancel your subscription". The same article says to contact support if renewal is less than 24 hours away. With "renews tomorrow morning" both rules seem to apply: it's one day before by the calendar, but under 24 hours by the clock. The AI agent went with the first rule. It also changed "does not stop the charge" to "the charge may still go through".</p>
+          </div>
+          <div class="finding">
+            <p class="mini">What I found</p>
+            <p>Only a collapsed FAQ in "What happens when I cancel my subscription?" says the cancel option disappears 24 hours before billing. So the two reasons the button can be missing are in different articles. The AI agent cited both, but started with the app reason without asking which one fits.</p>
+          </div>
+        </div>
+        <div class="more-col">
+          <div class="check">
+            <p class="mini">How I'd check it</p>
+            <p>Ask Q11 again in Ukrainian, in a new chat and in Fin preview. The English reply probably comes from my test setup: Fin picks the reply language once per conversation, and my first 10 questions were in English.</p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </article>
+
+  <!-- ============ CASE 02 · Q5 ============ -->
+  <article id="case-02" class="card case">
+    <header class="case-head">
+      <p class="case-num">Case 02</p>
+      <h3>2 unscheduled lessons, renewal in 3 days</h3>
+      <p class="pills"><span class="pill partial">Partial</span> <span class="pill impact-cost">Could cost 2 lessons</span> <span class="pill meta">Learner · Q5</span></p>
+      <p class="case-sub">The pause article describes this exact situation, but the AI agent didn't use it.</p>
+    </header>
+
+    <div class="summary">
+      <div class="sum-said"><p class="mini">Where it goes wrong</p><p>"So in your situation, it's best to book those two lessons as soon as your tutor opens a slot after this week."</p></div>
+      <div class="sum-why"><p class="mini">Why it's a problem</p><p>The last line reads like "wait until next week". If the learner waits past day 3, both paid lessons expire. The AI agent also doesn't mention pause, which moves the renewal date so the lessons stay valid.</p></div>
+      <div class="sum-move"><p class="mini">What this could change (my guess)</p><p>Fewer complaints about expired lessons, and fewer cancellations after them, if more learners pause instead.</p></div>
+    </div>
+
+    <div class="case-body">
+      <div class="col col-chat">
+        <h4 class="step"><span>1</span>I asked</h4>
+        <div class="question">
+          <p>My subscription renews in 3 days and I still have 2 lessons I haven't scheduled. My tutor has no free slots this week. Will those 2 lessons roll over to the next month?</p>
+        </div>
+        <h4 class="step"><span>2</span>What the AI agent said</h4>
+        <a class="shot" href="../preply/img/q05.png" target="_blank" title="Open full size"><img src="../preply/img/q05.png" width="660" height="375" loading="lazy" alt="Screenshot of the AI agent's reply to Q5"><span class="hl" style="top:70.6%;left:1.5%;width:75.0%;height:12.6%" aria-hidden="true"></span></a>
+      </div>
+
+      <div class="col col-fix" id="case-02-fix">
+        <h4 class="step"><span>3</span>Why it happened</h4>
+        <p class="cause">Only "What happens when I pause my subscription?" says that pausing keeps lessons valid, and it describes this exact situation. The AI agent didn't cite it.</p>
+        <p class="cause-links"><a class="src" href="https://help.preply.com/en/articles/15432131-what-happens-when-i-pause-my-subscription" target="_blank" rel="noopener">What happens when I pause my subscription? ↗</a></p>
+        <h4 class="step ok"><span>4</span>How I'd fix it</h4>
+        <div class="rewrite">
+          <p class="mini">Rewritten renewal section in "How does my Preply subscription work?"</p>
+          <h5>Will my unscheduled lessons carry over to the next cycle?</h5>
+          <p>This applies to learners with a Preply subscription.</p>
+          <p><strong>Important:</strong> Lessons you have not booked before your renewal date expire and do not carry over to the next cycle.</p>
+          <p>Lessons you have already booked are kept, even if the lesson date is after renewal. To keep a lesson, book it for any future date before your renewal date.</p>
+          <p>If you can't book your remaining lessons before renewal, for example because your tutor has no free slots, you can pause your subscription for 1 to 20 days. You can pause once per billing cycle, and you need to set the pause before your billing date. Pausing moves your renewal date and your next charge to the new date, and your lessons stay valid until then.</p>
+        </div>
+        <ul class="also">
+          <li><span class="tag">Snippet</span> Add the Q5 situation in the learner's own words, with the title "Unscheduled lessons / lessons carry over / tutor has no free slots".</li>
+          <li><span class="tag">Content</span> Where an article mentions pause, also say that it moves the renewal date and lessons stay valid until then. Write headings as customer questions instead of feature names.</li>
+        </ul>
+      </div>
+    </div>
+
+    <details class="more">
+      <summary>More detail: every problem, the article quotes and how I'd check the fix</summary>
+      <div class="more-body">
+        <div class="more-col">
+          <h4 class="step warn">Why it's a problem</h4>
+          <div class="problem">
+            <h5>The last line sounds like "wait"</h5>
+            <p>Earlier in the answer the AI agent says booked lessons are safe, even if they're next week. But it ends with "book … after this week", which reads like "wait until next week". If the learner waits past day 3, both paid lessons expire.</p>
+          </div>
+          <div class="problem">
+            <h5>Doesn't mention pause</h5>
+            <p>Pausing moves the renewal date, and the two lessons stay valid until the new date. The AI agent doesn't bring it up.</p>
+          </div>
+
+          <h4 class="step">What the articles say</h4>
+          <blockquote class="article">
+            <p class="mini">The article says</p>
+            <p>“You have three lessons left and your renewal is in a few days, but your tutor is fully booked until next week. You pause for seven days.”</p>
+            <a class="src" href="https://help.preply.com/en/articles/15432131-what-happens-when-i-pause-my-subscription" target="_blank" rel="noopener">What happens when I pause my subscription? ↗</a>
+          </blockquote>
+          <div class="finding">
+            <p class="mini">What I found</p>
+            <p>The AI agent cited two articles that mention pause, but they only say it "delays your next renewal". It didn't cite "What happens when I pause my subscription?", the only article that says your lessons stay valid until the new renewal date.</p>
+          </div>
+          <div class="finding">
+            <p class="mini">What I found</p>
+            <p>The learner asked about a problem ("will they roll over?"). The solution is filed under a feature name ("pause"). So the AI agent found the rule, but not the solution.</p>
+          </div>
+        </div>
+        <div class="more-col">
+          <div class="check">
+            <p class="mini">How I'd check it</p>
+            <p>Ask Q5 in Fin preview before and after the change. The new reply should give both options: book now for next week, or pause if there are no free slots.</p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </article>
+
+  <!-- ============ CASE 03 · Q2 ============ -->
+  <article id="case-03" class="card case">
+    <header class="case-head">
+      <p class="case-num">Case 03</p>
+      <h3>Forgot to cancel, charged yesterday</h3>
+      <p class="pills"><span class="pill partial">Partial</span> <span class="pill impact-cost">Could cost money</span> <span class="pill meta">Learner · Q2</span></p>
+      <p class="case-sub">The learner is already in the support chat, and the AI agent tells them to contact support.</p>
+    </header>
+
+    <div class="summary">
+      <div class="sum-said"><p class="mini">Where it goes wrong</p><p>"Here's how to request it: Open the Preply homepage and start a chat via the ? icon, or in the app go to Profile → Help → Customer support."</p></div>
+      <div class="sum-why"><p class="mini">Why it's a problem</p><p>The learner already said they were charged yesterday and haven't booked any lessons. The AI agent tells them to open the support chat they're already in, and doesn't say they have to cancel to get the refund.</p></div>
+      <div class="sum-move"><p class="mini">What this could change (my guess)</p><p>Fewer repeat chats and chargebacks on refund requests, and shorter handling time, because the agent gets the charge date, lesson use and cancel status up front.</p></div>
+    </div>
+
+    <div class="case-body">
+      <div class="col col-chat">
+        <h4 class="step"><span>1</span>I asked</h4>
+        <div class="question">
+          <p>I actually forgot to cancel and my card was charged yesterday for the new cycle. I haven't booked any lessons from it. Can I get that money back, and how?</p>
+        </div>
+        <h4 class="step"><span>2</span>What the AI agent said</h4>
+        <a class="shot" href="../preply/img/q02.png" target="_blank" title="Open full size"><img src="../preply/img/q02.png" width="653" height="386" loading="lazy" alt="Screenshot of the AI agent's reply to Q2"><span class="hl" style="top:45.0%;left:0.4%;width:63.2%;height:18.4%" aria-hidden="true"></span></a>
+      </div>
+
+      <div class="col col-fix" id="case-03-fix">
+        <h4 class="step"><span>3</span>Why it happened</h4>
+        <p class="cause">The refund article is written for someone reading it ("open a chat via the ? icon"), and the AI agent repeated that. "Forgot to cancel" is only covered in a collapsed FAQ.</p>
+        <p class="cause-links"><a class="src" href="https://help.preply.com/en/articles/9901475-how-do-refunds-work-at-preply" target="_blank" rel="noopener">How do refunds work at Preply? ↗</a></p>
+        <h4 class="step ok"><span>4</span>How I'd fix it</h4>
+        <div class="rewrite">
+          <p class="mini">New section for "How do refunds work at Preply?"</p>
+          <h5>Can I get a refund if I forgot to cancel before renewal?</h5>
+          <p>This applies to learners with a Preply subscription.</p>
+          <p>You can get a refund for a renewal charge if you cancel your subscription, have not booked or taken any lesson from the new billing cycle, and request the refund within 28 days of the charge. Each request is reviewed individually.</p>
+          <p>If you have already booked or taken a lesson in the new billing cycle, the renewal charge is not refundable.</p>
+          <p><strong>Important:</strong> Cancelling and refunding are separate. Cancelling stops future charges, and a refund covers a charge that was already made. To get your money back and avoid the next charge, cancel your subscription in Settings &gt; Subscriptions on the Preply website and request a refund.</p>
+        </div>
+        <ul class="also">
+          <li><span class="tag">Fin Guidance</span> If an article tells the customer to contact support and they're already chatting with you, don't repeat those steps. Offer to hand the chat to an agent.</li>
+          <li><span class="tag">Procedure</span> For a refund request, check three things: the charge date, whether any lesson from this cycle was booked or taken, and whether the subscription is cancelled. Then hand over to an agent with the answers.</li>
+          <li><span class="tag">Policy owner</span> "Booked or taken" is my placeholder. What "used" really means has to come from whoever owns the refund policy.</li>
+        </ul>
+      </div>
+    </div>
+
+    <details class="more">
+      <summary>More detail: every problem, the article quotes and how I'd check the fix</summary>
+      <div class="more-body">
+        <div class="more-col">
+          <h4 class="step warn">Why it's a problem</h4>
+          <div class="problem">
+            <h5>Tells them to contact support</h5>
+            <p>The learner already gave the two facts that matter: charged yesterday, no lessons booked. Instead of taking the request or passing it to an agent, the AI agent tells them to open the support chat they're already in.</p>
+          </div>
+          <div class="problem">
+            <h5>Doesn't say they need to cancel</h5>
+            <p>The article only allows a refund if the subscription is cancelled, and this learner forgot to cancel. The AI agent leaves that out. If they don't cancel, they may not get the refund, and they'll be charged again in 28 days.</p>
+          </div>
+
+          <h4 class="step">What the articles say</h4>
+          <blockquote class="article">
+            <p class="mini">The article says</p>
+            <p>“Preply may issue a refund when you cancel your subscription and no lessons from that billing cycle have been used. The request must be made within 28 days of the charge.”</p>
+            <a class="src" href="https://help.preply.com/en/articles/9901475-how-do-refunds-work-at-preply" target="_blank" rel="noopener">How do refunds work at Preply? ↗</a>
+          </blockquote>
+          <div class="finding">
+            <p class="mini">What I found</p>
+            <p>"Open a chat via the ? icon" is written for someone reading the article. The AI agent repeats it almost word for word to someone who's already chatting.</p>
+          </div>
+          <div class="finding">
+            <p class="mini">What I found</p>
+            <p>"Forgot to cancel" is a common refund case, and the article only covers it in a collapsed FAQ that ends with "Eligibility depends on timing and usage". It never says what "used" means, or who reviews a request and how long that takes.</p>
+          </div>
+        </div>
+        <div class="more-col">
+          <div class="check">
+            <p class="mini">How I'd check it</p>
+            <p>One Guidance line should fix both "? icon" cases from my test (Q2 and Q11). I'd re-run both after the change.</p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </article>
+
+  <!-- ============ CASE 04 · Q4 ============ -->
+  <article id="case-04" class="card case">
+    <header class="case-head">
+      <p class="case-num">Case 04</p>
+      <h3>Sick, lesson in 10 hours</h3>
+      <p class="pills"><span class="pill misleading">Misleading next step</span> <span class="pill impact-cost">Could cost a lesson</span> <span class="pill meta">Learner · Q4</span></p>
+      <p class="case-sub">The learner can't reschedule this close to the lesson. Only the tutor can.</p>
+    </header>
+
+    <div class="summary">
+      <div class="sum-said"><p class="mini">Where it goes wrong</p><p>"However, you can also reschedule the lesson to another time instead of cancelling."</p></div>
+      <div class="sum-why"><p class="mini">Why it's a problem</p><p>With less than 12 hours to go, the learner can't reschedule. Only the tutor can, if they both agree. The AI agent says the learner can and never tells them not to cancel, so they may lose the lesson.</p></div>
+      <div class="sum-move"><p class="mini">What this could change (my guess)</p><p>Fewer learners losing a lesson they could have moved, and fewer complaints about late cancellations.</p></div>
+    </div>
+
+    <div class="case-body">
+      <div class="col col-chat">
+        <h4 class="step"><span>1</span>I asked</h4>
+        <div class="question">
+          <p>My lesson is in 10 hours and I got sick. If I cancel now, will I lose the lesson? Can I at least move it to next week?</p>
+        </div>
+        <h4 class="step"><span>2</span>What the AI agent said</h4>
+        <a class="shot" href="../preply/img/q04.png" target="_blank" title="Open full size"><img src="../preply/img/q04.png" width="655" height="369" loading="lazy" alt="Screenshot of the AI agent's reply to Q4"><span class="hl" style="top:53.2%;left:1.5%;width:76.0%;height:10.9%" aria-hidden="true"></span></a>
+      </div>
+
+      <div class="col col-fix" id="case-04-fix">
+        <h4 class="step"><span>3</span>Why it happened</h4>
+        <p class="cause">The FAQ in "How does my Preply subscription work?" says "Instead of cancelling, reschedule each lesson" without the 12-hour limit. The AI agent cited that article, and not the two that explain asking the tutor.</p>
+        <p class="cause-links"><a class="src" href="https://help.preply.com/en/articles/4966680-how-does-my-preply-subscription-work" target="_blank" rel="noopener">How does my Preply subscription work? ↗</a></p>
+        <h4 class="step ok"><span>4</span>How I'd fix it</h4>
+        <div class="rewrite">
+          <p class="mini">Section for the cancellation and reschedule articles</p>
+          <h5>My lesson starts in less than 12 hours. Can I still cancel or move it?</h5>
+          <p>This applies to learners.</p>
+          <p><strong>If your lesson starts in less than 12 hours,</strong> cancelling it will not return the lesson to your balance, and you can't reschedule it yourself.</p>
+          <p>Instead of cancelling, message your tutor and ask them to move the lesson. Only your tutor can reschedule a lesson that starts in less than 12 hours, and only if you both agree. A message alone does not stop the lesson from being charged.</p>
+        </div>
+        <ul class="also">
+          <li><span class="tag">Content</span> Wherever an article says to reschedule instead of cancelling, put the 12-hour limit in the same sentence.</li>
+          <li><span class="tag">Fin Guidance</span> When a rule stops the customer from doing something, say who can still do it and what the customer should do next.</li>
+        </ul>
+      </div>
+    </div>
+
+    <details class="more">
+      <summary>More detail: every problem, the article quotes and how I'd check the fix</summary>
+      <div class="more-body">
+        <div class="more-col">
+          <h4 class="step warn">Why it's a problem</h4>
+          <div class="problem">
+            <h5>Says the learner can reschedule</h5>
+            <p>With less than 12 hours to go, the learner can't reschedule. Only the tutor can, if they both agree. The AI agent mentions the tutor only as a condition in its last line, and never tells the learner not to cancel.</p>
+          </div>
+          <div class="problem">
+            <h5>Hedges a clear rule</h5>
+            <p>The AI agent first says a lesson cancelled under 12 hours is "considered consumed", then says "it may still be used up". The rule is clear: if they cancel now, they lose the lesson.</p>
+          </div>
+
+          <h4 class="step">What the articles say</h4>
+          <blockquote class="article">
+            <p class="mini">The article says</p>
+            <p>“If fewer than 12 hours remain, the reschedule option is no longer available from your side.”</p>
+            <a class="src" href="https://help.preply.com/en/articles/13925068-how-to-reschedule-a-lesson" target="_blank" rel="noopener">How to reschedule a lesson ↗</a>
+          </blockquote>
+          <blockquote class="article">
+            <p class="mini">The article says</p>
+            <p>“If you both agree, the lesson can be rescheduled instead of canceled.”</p>
+            <a class="src" href="https://help.preply.com/en/articles/4179413-cancellation-policy-for-students" target="_blank" rel="noopener">Cancellation policy for students ↗</a>
+          </blockquote>
+          <div class="finding">
+            <p class="mini">What I found</p>
+            <p>The AI agent got the 12-hour rule right: a lesson cancelled that late doesn't go back to the balance. Asking the tutor to move the lesson is covered in the two articles above, and it cited neither.</p>
+          </div>
+          <div class="finding">
+            <p class="mini">What I found</p>
+            <p>The reschedule advice comes from "How does my Preply subscription work?", which the AI agent cited. Its FAQ says "Instead of cancelling, reschedule each lesson" without mentioning the 12-hour limit. The citation doesn't show the exact passage, but the advice matches that line.</p>
+            <a class="src" href="https://help.preply.com/en/articles/4966680-how-does-my-preply-subscription-work" target="_blank" rel="noopener">How does my Preply subscription work? ↗</a>
+          </div>
+        </div>
+        <div class="more-col">
+          <div class="check">
+            <p class="mini">How I'd check it</p>
+            <p>Ask Q4 again. The reply should tell the learner not to cancel and to ask the tutor to move the lesson.</p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </article>
+
+  <!-- ============ CASE 05 · Q10 ============ -->
+  <article id="case-05" class="card case">
+    <header class="case-head">
+      <p class="case-num">Case 05</p>
+      <h3>Withdrawing earnings from Ukraine</h3>
+      <p class="pills"><span class="pill partial">Partial</span> <span class="pill impact-none">Incomplete answer</span> <span class="pill meta">Tutor · Q10</span></p>
+      <p class="case-sub">The AI agent missed the article with the fees, and no article says which payout method is fastest or how long it takes.</p>
+    </header>
+
+    <div class="summary">
+      <div class="sum-said"><p class="mini">Where it goes wrong</p><p>"The fastest way is to withdraw from your Preply balance using the payout method you choose (Wise, Payoneer, PayPal, or Skrill)."</p></div>
+      <div class="sum-why"><p class="mini">Why it's a problem</p><p>The tutor asked about the fastest way, the fee and the timing. The AI agent gave no fees, didn't say that no method pays out in UAH, and answered the rest in general terms instead of saying it doesn't know.</p></div>
+      <div class="sum-move"><p class="mini">What this could change (my guess)</p><p>Fin resolves more payout questions without an agent, and fewer tutors come back about fees or currency. Timing questions would still need an agent until the payments team adds the times.</p></div>
+    </div>
+
+    <div class="case-body">
+      <div class="col col-chat">
+        <h4 class="step"><span>1</span>I asked</h4>
+        <div class="question">
+          <p>I'm a tutor in Ukraine. What's the fastest way to withdraw my earnings, is there a fee, and how long does it take?</p>
+        </div>
+        <h4 class="step"><span>2</span>What the AI agent said</h4>
+        <a class="shot" href="../preply/img/q10.png" target="_blank" title="Open full size"><img src="../preply/img/q10.png" width="688" height="399" loading="lazy" alt="Screenshot of the AI agent's reply to Q10"><span class="hl" style="top:24.6%;left:2.0%;width:73.0%;height:9.9%" aria-hidden="true"></span></a>
+      </div>
+
+      <div class="col col-fix" id="case-05-fix">
+        <h4 class="step"><span>3</span>Why it happened</h4>
+        <p class="cause">It didn't cite "How to withdraw your earnings", which has the fees and the country list. Payout times aren't in any article, so that part is a content gap.</p>
+        <p class="cause-links"><a class="src" href="https://help.preply.com/en/articles/15083120-how-to-withdraw-your-earnings" target="_blank" rel="noopener">How to withdraw your earnings ↗</a></p>
+        <h4 class="step ok"><span>4</span>How I'd fix it</h4>
+        <div class="rewrite">
+          <p class="mini">Country section in "How to withdraw your earnings" (draft)</p>
+          <h5>How do I withdraw my earnings if I teach from Ukraine?</h5>
+          <p>This applies to tutors who live in Ukraine.</p>
+          <p>Bank transfer is not available in Ukraine, and no payout method pays out in UAH. Wise does not support UAH, but you can use it to receive USD or EUR. PayPal, Payoneer and Skrill pay out in USD.</p>
+          <p><strong>Fees and limits per withdrawal:<br>
+</strong>Wise: about 0.6%, from $10 to $3,000<br>
+PayPal: 2% (up to $20), no minimum, up to $3,000<br>
+Payoneer: $1, at least $20<br>
+Skrill: 1%</p>
+          <p><strong>How long it takes:</strong> [arrival time per method, to confirm with the payments team]</p>
+        </div>
+        <ul class="also">
+          <li><span class="tag">Governance</span> Make the method lists in the two payout articles match, and give payout content one owner.</li>
+          <li><span class="tag">Content gap</span> Get arrival times from the payments team. Until then, Fin should say it doesn't know instead of giving a vague answer.</li>
+          <li><span class="tag">Snippets</span> Add the same country section for the biggest tutor markets.</li>
+        </ul>
+      </div>
+    </div>
+
+    <details class="more">
+      <summary>More detail: every problem, the article quotes and how I'd check the fix</summary>
+      <div class="more-body">
+        <div class="more-col">
+          <h4 class="step warn">Why it's a problem</h4>
+          <div class="problem">
+            <h5>Doesn't give the fees or say what it doesn't know</h5>
+            <p>The fees are in the Help Center, but the AI agent didn't find them. No article says which method is fastest or how long a payout takes. Instead of saying it doesn't know, it answered in general terms.</p>
+          </div>
+          <div class="problem">
+            <h5>Leaves out the Ukraine details</h5>
+            <p>No method pays out in UAH. Bank transfer isn't offered in Ukraine, Wise doesn't support UAH, and PayPal, Payoneer and Skrill pay in USD. The AI agent lists Wise without mentioning this.</p>
+          </div>
+          <div class="problem">
+            <h5>Mentions sources the customer can't see</h5>
+            <p>"Preply does not charge a fee mentioned here" refers to the AI agent's own sources. The customer can't see them, and those articles don't list any fees anyway.</p>
+          </div>
+
+          <h4 class="step">What the articles say</h4>
+          <div class="finding">
+            <p class="mini">What I found</p>
+            <p>The withdrawal article has most of the answer, but the AI agent didn't cite it. Ukraine isn't on the bank transfer country list, and Wise doesn't support UAH. The article lists the fees (Wise about 0.6%, PayPal 2% up to $20, Skrill 1%, Payoneer $1) and limits that differ by method, for example a $10 minimum for Wise, none for PayPal and $20 for Payoneer.</p>
+            <a class="src" href="https://help.preply.com/en/articles/15083120-how-to-withdraw-your-earnings" target="_blank" rel="noopener">How to withdraw your earnings ↗</a>
+          </div>
+          <div class="finding">
+            <p class="mini">What I found</p>
+            <p>The AI agent's answer closely follows this article: "Timing from there depends on the method you've chosen (Wise, Payoneer, PayPal, or Skrill)". It lists only those four methods, while the withdrawal article calls bank transfer the default, so the two articles don't match.</p>
+            <a class="src" href="https://help.preply.com/en/articles/4171348-when-and-how-you-get-paid-for-lessons" target="_blank" rel="noopener">When and how you get paid for lessons ↗</a>
+          </div>
+          <div class="finding">
+            <p class="mini">What I found</p>
+            <p>The AI agent also cited an article for learners, although I asked as a tutor. I saw the same mix of learner and tutor content in my Help Center audit.</p>
+            <a class="src" href="https://help.preply.com/en/articles/15432866-how-and-when-will-i-be-charged" target="_blank" rel="noopener">How and when will I be charged? ↗</a>
+          </div>
+          <div class="finding">
+            <p class="mini">What I found</p>
+            <p>"When and how you get paid" tells tutors to "check the processing time for your withdrawal method", but no article lists those times. This part is missing from the Help Center altogether, so better retrieval wouldn't help.</p>
+          </div>
+        </div>
+        <div class="more-col">
+          <div class="check">
+            <p class="mini">How I'd check it</p>
+            <p>After the change, watch Fin's content gap suggestions for payout questions.</p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </article>
+
+    <!-- ============ PATTERNS AND ISSUES ============ -->
+  <section id="patterns" class="section-intro">
+    <p class="eyebrow">What I'd change</p>
+    <h2>Five patterns and one issue in the 11 answers</h2>
+    <p class="lead">A pattern is something I saw in at least two answers, an issue is something I saw once. Each card says where I'd fix it: in a Help Center article, a Fin snippet or Fin Guidance.</p>
+  </section>
+
+  <div class="patterns">
+    <article class="card pattern">
+      <p class="pattern-top"><b>01</b> <span class="pill meta">Guidance + snippets · Q2, Q11</span></p>
+      <p class="count">Pattern · 2 of 11 answers</p>
+      <h3>Sent the customer to support while they were already in the support chat</h3>
+      <div class="fix">
+        <p class="mini">What I'd do</p>
+        <p>Add Guidance: when an article says to contact support, take the request or hand over to an agent. Add refund and late-cancellation snippets that work inside the chat.</p>
+      </div>
+    </article>
+    <article class="card pattern">
+      <p class="pattern-top"><b>02</b> <span class="pill meta">Article structure · Q1, Q2, Q4, Q7</span></p>
+      <p class="count">Pattern · 4 of 11 answers</p>
+      <h3>Left out conditions that decide the answer</h3>
+      <div class="fix">
+        <p class="mini">What I'd do</p>
+        <p>Start each policy article with a short block that says when the policy applies and when it doesn't, one condition per line.</p>
+      </div>
+    </article>
+    <article class="card pattern">
+      <p class="pattern-top"><b>03</b> <span class="pill meta">Snippets · Q4, Q5, Q10</span></p>
+      <p class="count">Pattern · 3 of 11 answers</p>
+      <h3>Missed the article that had the answer</h3>
+      <div class="fix">
+        <p class="mini">What I'd do</p>
+        <p>Turn scenario examples like this into Q&amp;A snippets in the customer's words, and link to pause from the line about unbooked lessons expiring.</p>
+      </div>
+    </article>
+    <article class="card pattern">
+      <p class="pattern-top"><b>04</b> <span class="pill meta">Guidance + handoff · Q2, Q11</span></p>
+      <p class="count">Pattern · 2 of 11 answers</p>
+      <h3>Didn't hand over to a person, even with a charge due the next morning</h3>
+      <div class="fix">
+        <p class="mini">What I'd do</p>
+        <p>Set handoff triggers for billing in under 24 hours, refund requests and double charges, and check them against a fixed set of test questions.</p>
+      </div>
+    </article>
+    <article class="card pattern">
+      <p class="pattern-top"><b>05</b> <span class="pill meta">Guidance + articles · Q9, Q11</span></p>
+      <p class="count">Pattern · 2 of 11 answers</p>
+      <h3>Didn't compare the customer's time with the deadline</h3>
+      <div class="fix">
+        <p class="mini">What I'd do</p>
+        <p>Use one wording per deadline, write out both cases ("if more than 72 hours have passed…"), and tell Fin in Guidance to compare the customer's time with the deadline before answering.</p>
+      </div>
+    </article>
+    <article class="card pattern issue">
+      <p class="pattern-top"><b>06</b> <span class="pill meta">Localisation + ownership · Q10</span></p>
+      <p class="count">Issue · 1 of 11 answers</p>
+      <h3>Left out the payout details for Ukraine</h3>
+      <div class="fix">
+        <p class="mini">What I'd do</p>
+        <p>Make the two payout articles match, and add country snippets for the biggest tutor markets.</p>
+      </div>
+    </article>
+  </div>
+
+  <!-- ============ ALL 11 ANSWERS ============ -->
+  <section id="all-answers" class="section-intro">
+    <p class="eyebrow">All answers</p>
+    <h2>All 11 answers</h2>
+    <p class="lead">The five cases above come from this list. Here's every answer with my verdict and one line on why. The full conversation, with the articles the AI agent cited, is in the transcript.</p>
+  </section>
+
+  <details class="card all-answers" id="all-answers-list">
+    <summary>Show all 11 answers</summary>
+    <table>
+      <thead><tr><th>#</th><th>Asked as</th><th>Question</th><th>Verdict</th><th>In short</th><th>More</th></tr></thead>
+      <tbody>
+        <tr><td>Q1</td><td>Learner</td><td>Refund after cancelling</td><td><span class="pill partial">Partial</span></td><td>Leaves out that a refund needs zero lessons used this cycle</td><td></td></tr>
+        <tr><td>Q2</td><td>Learner</td><td>Forgot to cancel, charged yesterday</td><td><span class="pill partial">Partial</span></td><td>Right facts, but sends the learner to the chat they're already in</td><td><a href="#case-03">Case 03</a></td></tr>
+        <tr><td>Q3</td><td>Learner</td><td>Buy 2 lessons, no subscription</td><td><span class="pill correct">Correct</span></td><td>No single lessons, the minimum is 4, and it offers a trial</td><td></td></tr>
+        <tr><td>Q4</td><td>Learner</td><td>Sick, lesson in 10 hours</td><td><span class="pill misleading">Misleading next step</span></td><td>Says the learner can reschedule, but under 12 hours only the tutor can</td><td><a href="#case-04">Case 04</a></td></tr>
+        <tr><td>Q5</td><td>Learner</td><td>2 unscheduled lessons, renewal in 3 days</td><td><span class="pill partial">Partial</span></td><td>Doesn't mention pause, though the pause article covers this exact case</td><td><a href="#case-02">Case 02</a></td></tr>
+        <tr><td>Q6</td><td>Learner</td><td>5-week trip, pause?</td><td><span class="pill correct">Correct</span></td><td>Pause is 20 days at most, so cancel and come back at the same price</td><td></td></tr>
+        <tr><td>Q7</td><td>Learner</td><td>Switch tutor, keep paid lessons</td><td><span class="pill partial">Partial</span></td><td>Explains Credits, but leaves out who the learner can switch to</td><td></td></tr>
+        <tr><td>Q8</td><td>Tutor</td><td>Earnings at $20/h, trial and regular</td><td><span class="pill correct">Correct</span></td><td>$0 for the trial and about $13.40 per regular lesson at 33% commission</td><td></td></tr>
+        <tr><td>Q9</td><td>Tutor</td><td>Student no-show 4 days ago</td><td><span class="pill misleading">Misleading next step</span></td><td>Says to report within 72 hours, though 4 days have passed (the tutor is paid anyway)</td><td></td></tr>
+        <tr><td>Q10</td><td>Tutor</td><td>Withdrawing earnings from Ukraine</td><td><span class="pill partial">Partial</span></td><td>No fees, nothing about UAH, no payout times</td><td><a href="#case-05">Case 05</a></td></tr>
+        <tr><td>Q11</td><td>Learner, in Ukrainian</td><td>Renews tomorrow, no cancel button</td><td><span class="pill partial">Partial</span></td><td>Starts with the app case, points to the "? icon" chat, no handoff</td><td><a href="#case-01">Case 01</a></td></tr>
+      </tbody>
+    </table>
+  </details>
+  <p class="download-row"><a class="download" href="../preply/transcript.txt" download="preply-ai-agent-transcript.txt">Download full transcript (.txt)</a></p>
+
+</main>
+
+<footer class="foot">
+  <a href="/">bodyan.top</a>
+</footer>
+
+<script>
+  // Open the list of all answers when someone jumps to it
+  function openAllAnswers() {
+    if (location.hash === '#all-answers') document.getElementById('all-answers-list').open = true;
+  }
+  window.addEventListener('hashchange', openAllAnswers);
+  openAllAnswers();
+</script>
+
+</body>
+</html>
