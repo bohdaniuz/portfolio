@@ -61,7 +61,8 @@ h1, h2, h3, h4, h5 { margin: 0; line-height: 1.25; }
 /* ---------- overview ---------- */
 .overview h1 { font-size: clamp(28px, 3.4vw, 40px); max-width: 26ch; margin-bottom: 18px; letter-spacing: -.01em; }
 .numbers { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin: 32px 0 0; }
-.numbers-dark { grid-template-columns: repeat(2, 1fr); margin: 12px 0 32px; }
+.numbers-dark { grid-template-columns: repeat(2, 1fr); margin: 12px 0 0; }
+.jump { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 16px 0 32px; font-size: 14px; font-weight: 600; }
 .number { border-radius: 12px; padding: 18px 20px; font-size: 13.5px; line-height: 1.4; }
 .number b { display: block; font-size: 44px; line-height: 1.05; margin-bottom: 6px; }
 .number.plain { border: 1px solid var(--line); color: var(--muted); }
@@ -167,6 +168,25 @@ h1, h2, h3, h4, h5 { margin: 0; line-height: 1.25; }
 .pattern .fix { margin-top: auto; background: var(--accent-soft); border-radius: 12px; padding: 14px 16px; font-size: 14.5px; }
 .pattern .fix .mini { color: var(--accent); }
 
+/* ---------- all answers ---------- */
+.all-answers { padding: 0; overflow: hidden; }
+.all-answers summary { cursor: pointer; padding: 20px 40px; font-weight: 700; color: var(--accent); list-style: none; }
+.all-answers summary::-webkit-details-marker { display: none; }
+.all-answers summary::before { content: '+'; display: inline-block; width: 20px; }
+.all-answers[open] summary::before { content: '−'; }
+.all-answers[open] summary { border-bottom: 1px solid var(--line); }
+.all-answers table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.all-answers th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--faint); padding: 16px 12px 8px; }
+.all-answers td { padding: 12px; border-top: 1px solid var(--line); vertical-align: top; }
+.all-answers th:first-child, .all-answers td:first-child { padding-left: 40px; font-weight: 700; white-space: nowrap; }
+.all-answers th:last-child, .all-answers td:last-child { padding-right: 40px; white-space: nowrap; }
+.all-answers td:nth-child(2) { color: var(--muted); }
+.all-answers td:nth-child(3) { font-weight: 600; }
+.all-answers td:nth-child(4) { white-space: nowrap; }
+.all-answers td:nth-child(5) { color: var(--muted); }
+.download-row { margin: -8px 8px 0; }
+.download { display: inline-block; font-weight: 600; font-size: 14px; padding: 10px 16px; border-radius: 10px; background: var(--card); }
+
 .foot { max-width: 1320px; margin: 0 auto; padding: 0 32px 48px; font-size: 13px; color: var(--faint); }
 
 /* ---------- layout by width ---------- */
@@ -197,6 +217,16 @@ h1, h2, h3, h4, h5 { margin: 0; line-height: 1.25; }
   .scoring td { border: 0; padding: 0; }
   .scoring td:nth-child(2) { grid-column: 1 / -1; grid-row: 2; }
   .scoring td:last-child { justify-self: end; }
+  .all-answers summary { padding: 18px; }
+  .all-answers thead { display: none; }
+  .all-answers tr { display: grid; grid-template-columns: auto 1fr auto; gap: 4px 10px; padding: 14px 18px; border-top: 1px solid var(--line); }
+  .all-answers td, .all-answers td:first-child, .all-answers td:last-child { border: 0; padding: 0; }
+  .all-answers td:nth-child(2) { grid-column: 2; grid-row: 1; font-size: 13px; }
+  .all-answers td:nth-child(3) { grid-column: 1 / -1; grid-row: 2; }
+  .all-answers td:nth-child(4) { grid-column: 3; grid-row: 1; }
+  .all-answers td:nth-child(5) { grid-column: 1 / -1; grid-row: 3; }
+  .all-answers td:nth-child(6) { grid-column: 1 / -1; grid-row: 4; }
+  .all-answers td:nth-child(6):empty { display: none; }
   .method, .patterns { grid-template-columns: 1fr; }
   .section-intro { padding: 16px 4px 0; }
   .section-intro h2 { font-size: 26px; }

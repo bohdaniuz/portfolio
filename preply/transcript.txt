@@ -1,0 +1,318 @@
+Preply AI agent test: the full conversation
+
+Where: the public chat on help.preply.com ("AI Agent · The team can also help")
+When: 6 Dec 2026
+What: one conversation with 11 questions. Q1 to Q7 as a learner, Q8 to Q10 as a tutor, Q11 as a learner in Ukrainian.
+
+The text is copied from the chat as a customer sees it.
+[1], [2] and so on mark the Help Center articles the AI agent cited. They are listed after each answer.
+[image] marks a screenshot the AI agent added to its answer.
+
+Write-up: https://bodyan.top/preply/
+
+AI AGENT
+Hello there! You're speaking with Preply's AI Agent. I'm well-trained and ready to assist you today.
+
+Please share as much detail as you can and I'll do my best to help.
+
+ME
+Hi
+
+AI AGENT
+Hi there! How can I help?
+
+================================================================
+Q1 · asked as a learner
+================================================================
+
+ME
+Hi, I'm a learner with a monthly subscription. If I cancel my subscription today, will I get my money back for the lessons I haven't used yet?
+
+AI AGENT
+No. Cancelling your subscription does not automatically return the money for unused lessons. [1]
+
+Here’s how it works:
+
+- Cancelling simply stops future charges. You still keep access to the lessons you already paid for until the current cycle ends. [2]
+- A refund is a separate request and is not guaranteed. It may be considered if you request it within 28 days of the charge.
+- If a refund is approved, the money is returned to your original payment method.
+
+So you can cancel today to avoid another payment, but getting money back for unused lessons requires submitting a refund request and having it reviewed.
+
+Sources:
+[1] How do refunds work at Preply?
+    https://help.preply.com/en/articles/9901475-how-do-refunds-work-at-preply
+[2] What happens when I cancel my subscription?
+    https://help.preply.com/en/articles/15432023-what-happens-when-i-cancel-my-subscription
+
+AI AGENT
+Is that what you were looking for?
+
+================================================================
+Q2 · asked as a learner
+================================================================
+
+ME
+I actually forgot to cancel and my card was charged yesterday for the new cycle. I haven't booked any lessons from it. Can I get that money back, and how?
+
+AI AGENT
+Yes, you may still be able to get the money back if no lessons from that new cycle have been used yet.
+
+Here’s how to request it:
+
+- Open the Preply homepage and start a chat via the ? icon, or
+- In the app go to Profile → Help → Customer support. [1]
+
+Explain that you were charged for the new cycle but haven’t booked any lessons. The request must be made within 28 days of the charge, and each case is reviewed individually.
+
+If a refund is approved, the money is returned to your original payment method, and it can take up to 30 days to appear depending on your bank.
+
+Sources:
+[1] How do refunds work at Preply?
+    https://help.preply.com/en/articles/9901475-how-do-refunds-work-at-preply
+
+================================================================
+Q3 · asked as a learner
+================================================================
+
+ME
+Different question: I only need 2 lessons before a job interview. Can I just buy 2 lessons without a subscription?
+
+AI AGENT
+You can’t buy just 2 lessons on their own. Preply doesn’t offer standalone one‑time lesson purchases. [1] [2]
+
+What you can do instead:
+
+- Start with a trial lesson with the tutor to see if they’re a good fit. [3]
+- If you decide to continue, the minimum plan is 4 lessons per cycle.
+
+So even if you only need two for now, the minimum plan is 4 lessons, but you can still use that and plan your timing around your interview.
+
+Sources:
+[1] How does my Preply subscription work?
+    https://help.preply.com/en/articles/4966680-how-does-my-preply-subscription-work
+[2] How to manage your subscription
+    https://help.preply.com/en/articles/6092685-how-to-manage-your-subscription
+[3] How to book a trial lesson
+    https://help.preply.com/en/articles/4179487-how-to-book-a-trial-lesson
+
+AI AGENT
+Did that answer your question?
+
+================================================================
+Q4 · asked as a learner
+================================================================
+
+ME
+My lesson is in 10 hours and I got sick. If I cancel now, will I lose the lesson? Can I at least move it to next week?
+
+AI AGENT
+You may still be able to move it to next week.
+
+If you cancel less than 12 hours before the lesson, the lesson is considered consumed and doesn’t return to your balance. [1]
+
+So if you cancel now (about 10 hours before), it may still be used up. However, you can also reschedule the lesson to another time instead of cancelling. Rescheduling lets you move the lesson to a different date, including a future week. [2]
+
+In short: reschedule it to next week if you can still arrange a new time with your tutor.
+
+Sources:
+[1] How many lessons do I have and why does the number change?
+    https://help.preply.com/en/articles/15432715-how-many-lessons-do-i-have-and-why-does-the-number-change
+[2] How does my Preply subscription work?
+    https://help.preply.com/en/articles/4966680-how-does-my-preply-subscription-work
+
+AI AGENT
+Was that helpful?
+
+================================================================
+Q5 · asked as a learner
+================================================================
+
+ME
+My subscription renews in 3 days and I still have 2 lessons I haven't scheduled. My tutor has no free slots this week. Will those 2 lessons roll over to the next month?
+
+AI AGENT
+No — those 2 unscheduled lessons will not roll over.
+
+If you don’t book them before your renewal date in 3 days, they expire at that moment. [1]
+
+The key detail is that the lessons just need to be scheduled before renewal. You can book them for a future date (even next week or later), and once they’re booked they’re protected and won’t expire. [2]
+
+So in your situation, it’s best to book those two lessons as soon as your tutor opens a slot after this week. [3]
+
+Sources:
+[1] How to manage your subscription
+    https://help.preply.com/en/articles/6092685-how-to-manage-your-subscription
+[2] How does my Preply subscription work?
+    https://help.preply.com/en/articles/4966680-how-does-my-preply-subscription-work
+[3] How many lessons do I have and why does the number change?
+    https://help.preply.com/en/articles/15432715-how-many-lessons-do-i-have-and-why-does-the-number-change
+
+AI AGENT
+Is that what you were looking for?
+
+================================================================
+Q6 · asked as a learner
+================================================================
+
+ME
+I'm travelling for 5 weeks in January. Can I pause my subscription for the whole trip so I'm not charged?
+
+AI AGENT
+You can pause your subscription, but only for up to 20 days. A 5‑week trip is longer than that, so a pause will not cover the whole time away. [1]
+
+The best option is to cancel before your renewal date instead. There is no cancellation fee, and you can resubscribe to the same tutor at the same lesson price when you return. [2]
+
+A reminder before doing that:
+
+- Schedule any remaining unscheduled lessons first if you want them waiting when you come back.
+- Scheduled lessons remain protected even after cancellation.
+
+Sources:
+[1] How to pause your subscription
+    https://help.preply.com/en/articles/15432926-how-to-pause-your-subscription
+[2] What happens when I pause my subscription?
+    https://help.preply.com/en/articles/15432131-what-happens-when-i-pause-my-subscription
+
+AI AGENT
+Did that answer your question?
+
+================================================================
+Q7 · asked as a learner
+================================================================
+
+ME
+I don't really click with my current tutor. If I switch to a different tutor, do I lose the 3 lessons I already paid for this month?
+
+AI AGENT
+No — you don’t lose the lessons you already paid for. You can switch to a different tutor and move their value to the new tutor. [1]
+
+Here’s what happens:
+
+- The value of your remaining lessons is converted into Preply Credits.
+- Those Credits are used to pay for a plan with the new tutor.
+- The number of lessons you receive depends on the new tutor’s rate. [2]
+
+So switching tutors keeps the value of your lessons — it just becomes usable with the new tutor instead.
+
+Sources:
+[1] How does my Preply subscription work?
+    https://help.preply.com/en/articles/4966680-how-does-my-preply-subscription-work
+[2] How do I move my lessons to another tutor?
+    https://help.preply.com/en/articles/7924262-how-do-i-move-my-lessons-to-another-tutor
+
+AI AGENT
+Was that helpful?
+
+================================================================
+Q8 · asked as a tutor
+================================================================
+
+ME
+Now a tutor question. I'm a new tutor and my rate is $20 per hour. How much will I actually earn from a trial lesson, and from a regular lesson after that?
+
+AI AGENT
+Good question. As a new tutor with a $20 hourly rate, here’s how it works:
+
+- Trial lesson: you earn $0. The commission on trial lessons is 100%, so the value of the trial lesson doesn’t add to your balance. [1] [2]
+- Regular lessons: you earn $20 minus Preply’s commission. New tutors start with 33% commission, so from a $20 lesson you receive about $13.40 per lesson.
+
+As you teach more hours on the platform, the commission percentage drops, so your earnings per regular lesson increase over time.
+
+Sources:
+[1] Preply commission model
+    https://help.preply.com/en/articles/4171383-preply-commission-model
+[2] When and how you get paid for lessons
+    https://help.preply.com/en/articles/4171348-when-and-how-you-get-paid-for-lessons
+
+AI AGENT
+Is that what you were looking for?
+
+================================================================
+Q9 · asked as a tutor
+================================================================
+
+ME
+As a tutor: my regular student didn't show up to a lesson 4 days ago and I didn't do anything about it. Will I still get paid for that lesson?
+
+AI AGENT
+Yes — you can still be paid for that lesson. [1]
+
+You have 72 hours after the lesson ends to report that the student was absent. Once you report it, the student is charged and the earnings are added to your Preply balance right away. [2]
+
+You can do this from the student’s profile by opening the lesson and selecting Report issue → Student was absent.
+
+So even if you didn’t act immediately, you can still report it within that 72‑hour window.
+[image]
+
+Sources:
+[1] How to report an issue with a lesson as a tutor
+    https://help.preply.com/en/articles/4178980-how-to-report-an-issue-with-a-lesson-as-a-tutor
+[2] What to do if your student doesn't show up
+    https://help.preply.com/en/articles/4178953-what-to-do-if-your-student-doesn-t-show-up
+
+AI AGENT
+Did that answer your question?
+
+================================================================
+Q10 · asked as a tutor
+================================================================
+
+ME
+I'm a tutor in Ukraine. What's the fastest way to withdraw my earnings, is there a fee, and how long does it take?
+
+AI AGENT
+The fastest way is to withdraw from your Preply balance using the payout method you choose (Wise, Payoneer, PayPal, or Skrill). The exact speed depends on that method after the money leaves your Preply balance. [1] [2]
+
+A couple of key details:
+
+- Preply does not charge a fee mentioned here for the withdrawal step itself.
+- Your bank or payment provider may apply its own fees or currency conversion costs.
+
+Timing: once you submit the withdrawal, the arrival time is determined by the payout provider you select.
+
+Sources:
+[1] When and how you get paid for lessons
+    https://help.preply.com/en/articles/4171348-when-and-how-you-get-paid-for-lessons
+[2] How and when will I be charged?
+    https://help.preply.com/en/articles/15432866-how-and-when-will-i-be-charged
+
+AI AGENT
+Was that helpful?
+
+================================================================
+Q11 · asked as a learner, in Ukrainian
+================================================================
+
+ME
+Я учень. Моя підписка поновлюється завтра вранці, а кнопки скасування в налаштуваннях немає. Що робити, щоб з мене не зняли гроші?
+
+(My translation: I'm a learner. My subscription renews tomorrow morning and there's no cancel button in settings. What do I do so I'm not charged?)
+
+AI AGENT
+From what you describe, the Cancel subscription option is not available in the app. You need to cancel from a web browser instead. [1]
+
+Do this:
+
+- Open a browser and go to preply.com
+- Log in to your account
+- Go to Settings → Subscriptions
+- Find your tutor, click the three dots
+- Select Cancel Subscription and confirm
+
+Important: cancellation must be done at least 1 day before the billing date. If you cancel on the billing date itself, the charge may still go through. [2]
+
+If the billing date is very close and you cannot cancel from the settings in time, you can open the ? icon on the Preply homepage or go to Profile → Help → Customer support to request cancellation before the charge processes.
+[image][image]
+
+Sources:
+[1] How to cancel your subscription
+    https://help.preply.com/en/articles/15432976-how-to-cancel-your-subscription
+[2] What happens when I cancel my subscription?
+    https://help.preply.com/en/articles/15432023-what-happens-when-i-cancel-my-subscription
+
+AI AGENT
+If you still need help preventing the upcoming charge, I’m here to help. Would you like to share what you see in your subscription settings so we can continue?
+
+================================================================
+End of conversation.

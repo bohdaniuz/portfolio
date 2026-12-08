@@ -26,6 +26,7 @@
     <a href="#overview">Overview</a>
     <a href="#cases">Cases</a>
     <a href="#patterns">Patterns</a>
+    <a href="#all-answers">All answers</a>
   </nav>
 </header>
 
@@ -48,6 +49,7 @@
       <div class="number dark"><b>0</b><span>handoffs to a person, including a charge due the next morning</span></div>
       <div class="number dark"><b>2</b><span>times the AI agent told me to open the support chat while I was already in it</span></div>
     </div>
+    <p class="jump"><a href="#all-answers">See all 11 answers ↓</a><a href="transcript.txt" download="preply-ai-agent-transcript.txt">Download full transcript (.txt)</a></p>
 
     <dl class="method">
       <div><dt>Where</dt><dd>The public chat on help.preply.com ("AI Agent · The team can also help"). No account, just my email.</dd></div>
@@ -67,7 +69,7 @@
           <tr><td><span class="pill wrong">Wrong</span></td><td>The answer goes against the Help Center.</td><td>None</td></tr>
         </tbody>
       </table>
-      <p class="note">Q9 isn't one of the five cases below. A tutor asked about a student who didn't show up 4 days ago. The AI agent told them to report it within 72 hours, but that window had already closed. The tutor gets paid anyway, so this one costs nothing.</p>
+      <p class="note">Q9 isn't one of the five cases below, but it's in <a href="#all-answers">the list of all 11 answers</a> at the end. A tutor asked about a student who didn't show up 4 days ago. The AI agent told them to report it within 72 hours, but that window had already closed. The tutor gets paid anyway, so this one costs nothing.</p>
       <p class="note">Each case also shows what the answer could cost the customer if they followed it: money, a lesson, or nothing beyond an incomplete answer.</p>
     </div>
   </section>
@@ -550,11 +552,48 @@ Skrill: 1%</p>
     </article>
   </div>
 
+  <!-- ============ ALL 11 ANSWERS ============ -->
+  <section id="all-answers" class="section-intro">
+    <p class="eyebrow">All answers</p>
+    <h2>All 11 answers</h2>
+    <p class="lead">The five cases above come from this list. Here's every answer with my verdict and one line on why. The full conversation, with the articles the AI agent cited, is in the transcript.</p>
+  </section>
+
+  <details class="card all-answers" id="all-answers-list">
+    <summary>Show all 11 answers</summary>
+    <table>
+      <thead><tr><th>#</th><th>Asked as</th><th>Question</th><th>Verdict</th><th>In short</th><th>More</th></tr></thead>
+      <tbody>
+        <tr><td>Q1</td><td>Learner</td><td>Refund after cancelling</td><td><span class="pill partial">Partial</span></td><td>Leaves out that a refund needs zero lessons used this cycle</td><td></td></tr>
+        <tr><td>Q2</td><td>Learner</td><td>Forgot to cancel, charged yesterday</td><td><span class="pill partial">Partial</span></td><td>Right facts, but sends the learner to the chat they're already in</td><td><a href="#case-03">Case 03</a></td></tr>
+        <tr><td>Q3</td><td>Learner</td><td>Buy 2 lessons, no subscription</td><td><span class="pill correct">Correct</span></td><td>No single lessons, the minimum is 4, and it offers a trial</td><td></td></tr>
+        <tr><td>Q4</td><td>Learner</td><td>Sick, lesson in 10 hours</td><td><span class="pill misleading">Misleading next step</span></td><td>Says the learner can reschedule, but under 12 hours only the tutor can</td><td><a href="#case-04">Case 04</a></td></tr>
+        <tr><td>Q5</td><td>Learner</td><td>2 unscheduled lessons, renewal in 3 days</td><td><span class="pill partial">Partial</span></td><td>Doesn't mention pause, though the pause article covers this exact case</td><td><a href="#case-02">Case 02</a></td></tr>
+        <tr><td>Q6</td><td>Learner</td><td>5-week trip, pause?</td><td><span class="pill correct">Correct</span></td><td>Pause is 20 days at most, so cancel and come back at the same price</td><td></td></tr>
+        <tr><td>Q7</td><td>Learner</td><td>Switch tutor, keep paid lessons</td><td><span class="pill partial">Partial</span></td><td>Explains Credits, but leaves out who the learner can switch to</td><td></td></tr>
+        <tr><td>Q8</td><td>Tutor</td><td>Earnings at $20/h, trial and regular</td><td><span class="pill correct">Correct</span></td><td>$0 for the trial and about $13.40 per regular lesson at 33% commission</td><td></td></tr>
+        <tr><td>Q9</td><td>Tutor</td><td>Student no-show 4 days ago</td><td><span class="pill misleading">Misleading next step</span></td><td>Says to report within 72 hours, though 4 days have passed (the tutor is paid anyway)</td><td></td></tr>
+        <tr><td>Q10</td><td>Tutor</td><td>Withdrawing earnings from Ukraine</td><td><span class="pill partial">Partial</span></td><td>No fees, nothing about UAH, no payout times</td><td><a href="#case-05">Case 05</a></td></tr>
+        <tr><td>Q11</td><td>Learner, in Ukrainian</td><td>Renews tomorrow, no cancel button</td><td><span class="pill partial">Partial</span></td><td>Starts with the app case, points to the "? icon" chat, no handoff</td><td><a href="#case-01">Case 01</a></td></tr>
+      </tbody>
+    </table>
+  </details>
+  <p class="download-row"><a class="download" href="transcript.txt" download="preply-ai-agent-transcript.txt">Download full transcript (.txt)</a></p>
+
 </main>
 
 <footer class="foot">
   <a href="/">bodyan.top</a>
 </footer>
+
+<script>
+  // Open the list of all answers when someone jumps to it
+  function openAllAnswers() {
+    if (location.hash === '#all-answers') document.getElementById('all-answers-list').open = true;
+  }
+  window.addEventListener('hashchange', openAllAnswers);
+  openAllAnswers();
+</script>
 
 </body>
 </html>
