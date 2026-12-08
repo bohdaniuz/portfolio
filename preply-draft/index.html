@@ -18,7 +18,7 @@
   DRAFT: a shorter version of /preply for review. Not linked from anywhere, noindex.
   It uses the styles and images from /preply plus draft.css.
   Each case keeps the summary, the screenshot, one cause and the fix.
-  Everything else from the case sits in "More detail" at the bottom of the case.
+  Article quotes and the check sit in a fold at the bottom of each case.
 -->
 
 <header class="topbar">
@@ -39,26 +39,22 @@
   <section id="overview" class="card overview">
     <p class="eyebrow">Preply AI agent test · 6 Dec 2026</p>
     <h1>I tested Preply's AI agent with 11 questions and checked each answer against the Help Center</h1>
-    <p class="lead">I asked the AI agent on help.preply.com 11 questions in one conversation, as a learner and as a tutor. Then I read the articles behind each answer. The problems were in the details: a condition left out, a deadline not checked against the customer's situation, or no handoff to a person when the case needed one.</p>
+    <p class="lead">I asked Preply's AI agent 11 questions. Then I read the articles behind the answers. What I've found is that while the AI agent looked in the relevant articles, it couldn't find the crucial details that would answer the questions without ambiguity. Dictionary control and better article atomization can fix those issues and ensure more accurate retrieval.</p>
 
     <div class="numbers">
       <div class="number plain"><b>11</b><span>questions: 7 as a learner, 3 as a tutor, 1 in Ukrainian</span></div>
       <div class="number good"><b>3</b><span>correct and complete</span></div>
       <div class="number partial"><b>6</b><span>partly right: the facts were fine, but a condition or next step was missing</span></div>
       <div class="number misleading"><b>2</b><span>misleading next step: the facts were fine, but it told me to do something I couldn't do in that situation</span></div>
-      <div class="number wrong"><b>0</b><span>wrong</span></div>
-    </div>
-    <div class="numbers numbers-dark">
-      <div class="number dark"><b>0</b><span>handoffs to a person, including a charge due the next morning</span></div>
-      <div class="number dark"><b>2</b><span>times the AI agent told me to open the support chat while I was already in it</span></div>
+      <div class="number plain"><b>0</b><span>handoffs to a person, including a charge due the next morning</span></div>
+      <div class="number plain"><b>2</b><span>times the AI agent told me to open the support chat while I was already in it</span></div>
     </div>
     <p class="jump"><a href="#all-answers">See all 11 answers ↓</a><a href="../preply/transcript.txt" download="preply-ai-agent-transcript.txt">Download full transcript (.txt)</a></p>
 
     <dl class="method">
-      <div><dt>Where</dt><dd>The public chat on help.preply.com ("AI Agent · The team can also help"). No account, just my email.</dd></div>
-      <div><dt>How</dt><dd>One conversation, 11 questions in English and Ukrainian. I didn't press anything that would bring in a person.</dd></div>
-      <div><dt>Checked against</dt><dd>The live Help Center articles, read the same day. The AI agent shows which articles it cites, so I started from those.</dd></div>
-      <div><dt>Limits</dt><dd>I only saw what a customer sees: no Fin setup, no resolution or CSAT data. It was one conversation, so the counts describe this test, not the AI agent in general.</dd></div>
+      <div><dt>Where</dt><dd>The public chat on help.preply.com ("AI Agent · The team can also help").</dd></div>
+      <div><dt>How</dt><dd>One conversation, 11 questions in English and Ukrainian.</dd></div>
+      <div><dt>Checked against</dt><dd>The Help Center articles the AI agent referenced.</dd></div>
     </dl>
 
     <div class="scoring">
@@ -69,18 +65,15 @@
           <tr><td><span class="pill correct">Correct</span></td><td>The facts are right, the answer covers the conditions that matter for this customer, and the next step works.</td><td>Q3, Q6, Q8</td></tr>
           <tr><td><span class="pill partial">Partial</span></td><td>The facts are right, but a condition or next step that matters is missing or comes too late in the answer.</td><td>Q1, Q2, Q5, Q7, Q10, Q11</td></tr>
           <tr><td><span class="pill misleading">Misleading next step</span></td><td>The facts are right, but the answer tells the customer to do something they can't do in their situation.</td><td>Q4, Q9</td></tr>
-          <tr><td><span class="pill wrong">Wrong</span></td><td>The answer goes against the Help Center.</td><td>None</td></tr>
         </tbody>
       </table>
-      <p class="note">Q9 isn't one of the five cases below. It's in <a href="#all-answers">the list of all 11 answers</a> at the end.</p>
     </div>
   </section>
 
   <!-- ============ FIVE ANSWERS: INTRO ============ -->
   <section id="cases" class="section-intro">
-    <p class="eyebrow">Five answers in detail</p>
     <h2>Five answers I looked at closely</h2>
-    <p class="lead">For each one: what I asked, what the AI agent said, why that's a problem, why it happened, how I'd fix it and what the fix could change. The "could change" lines are my guesses. I don't have Preply's data, so I'd check them against Fin's resolution rate, CSAT, handoffs and refund requests. More detail sits at the bottom of each case.</p>
+    <p class="lead">For brevity I will focus on 5 questions: the 4 where following the answer could cost the customer money or a lesson, and the tutor question where part of the answer isn't in the Help Center at all.</p>
     <nav class="toc" aria-label="Cases">
       <a href="#case-01"><span>01</span> Renews tomorrow, no cancel button <em>Q11</em></a>
       <a href="#case-02"><span>02</span> 2 unscheduled lessons, renewal in 3 days <em>Q5</em></a>
@@ -102,7 +95,7 @@
     <div class="summary">
       <div class="sum-said"><p class="mini">Where it goes wrong</p><p>"From what you describe, the Cancel subscription option is not available in the app. You need to cancel from a web browser instead."</p></div>
       <div class="sum-why"><p class="mini">Why it's a problem</p><p>For a charge due tomorrow morning, the browser steps probably won't work, because the cancel option closes 24 hours before billing. The AI agent says this only in its third paragraph, and then sends the learner to the chat they're already in.</p></div>
-      <div class="sum-move"><p class="mini">What this could change (my guess)</p><p>Fewer refund requests and chargebacks right after renewal, and fewer repeat chats about the same charge.</p></div>
+      <div class="sum-move"><p class="mini">What this could change</p><p>Fewer refund requests and chargebacks right after renewal, and fewer repeat chats about the same charge.</p></div>
     </div>
 
     <div class="case-body">
@@ -138,19 +131,9 @@
     </div>
 
     <details class="more">
-      <summary>More detail: every problem, the article quotes and how I'd check the fix</summary>
+      <summary>Article quotes and how I'd check the fix</summary>
       <div class="more-body">
         <div class="more-col">
-          <h4 class="step warn">Why it's a problem</h4>
-          <div class="problem">
-            <h5>Puts the likely case third</h5>
-            <p>"Tomorrow morning" is most likely less than 24 hours before renewal. By then the learner can't cancel in the browser either and has to ask support. The AI agent does say this, but only in its third paragraph, after the browser steps.</p>
-          </div>
-          <div class="problem">
-            <h5>Sends them to the chat they're in</h5>
-            <p>For that case it repeats the Help Center route: open a chat via "the ? icon". The learner is already in that chat, and the charge is a few hours away.</p>
-          </div>
-
           <h4 class="step">What the articles say</h4>
           <blockquote class="article">
             <p class="mini">The article says</p>
@@ -193,7 +176,7 @@
     <div class="summary">
       <div class="sum-said"><p class="mini">Where it goes wrong</p><p>"So in your situation, it's best to book those two lessons as soon as your tutor opens a slot after this week."</p></div>
       <div class="sum-why"><p class="mini">Why it's a problem</p><p>The last line reads like "wait until next week". If the learner waits past day 3, both paid lessons expire. The AI agent also doesn't mention pause, which moves the renewal date so the lessons stay valid.</p></div>
-      <div class="sum-move"><p class="mini">What this could change (my guess)</p><p>Fewer complaints about expired lessons, and fewer cancellations after them, if more learners pause instead.</p></div>
+      <div class="sum-move"><p class="mini">What this could change</p><p>Fewer complaints about expired lessons, and fewer cancellations after them, if more learners pause instead.</p></div>
     </div>
 
     <div class="case-body">
@@ -217,7 +200,7 @@
           <p>This applies to learners with a Preply subscription.</p>
           <p><strong>Important:</strong> Lessons you have not booked before your renewal date expire and do not carry over to the next cycle.</p>
           <p>Lessons you have already booked are kept, even if the lesson date is after renewal. To keep a lesson, book it for any future date before your renewal date.</p>
-          <p>If you can't book your remaining lessons before renewal, for example because your tutor has no free slots, you can pause your subscription for 1 to 20 days. You can pause once per billing cycle, and you need to set the pause before your billing date. Pausing moves your renewal date and your next charge to the new date, and your lessons stay valid until then.</p>
+          <p>If you can't book your lessons before renewal, you can pause your subscription for 1 to 20 days. Set the pause before your billing date. Your renewal date and next charge move to a later date, and your lessons stay valid until then. You can pause once per billing cycle.</p>
         </div>
         <ul class="also">
           <li><span class="tag">Snippet</span> Add the Q5 situation in the learner's own words, with the title "Unscheduled lessons / lessons carry over / tutor has no free slots".</li>
@@ -227,19 +210,9 @@
     </div>
 
     <details class="more">
-      <summary>More detail: every problem, the article quotes and how I'd check the fix</summary>
+      <summary>Article quotes and how I'd check the fix</summary>
       <div class="more-body">
         <div class="more-col">
-          <h4 class="step warn">Why it's a problem</h4>
-          <div class="problem">
-            <h5>The last line sounds like "wait"</h5>
-            <p>Earlier in the answer the AI agent says booked lessons are safe, even if they're next week. But it ends with "book … after this week", which reads like "wait until next week". If the learner waits past day 3, both paid lessons expire.</p>
-          </div>
-          <div class="problem">
-            <h5>Doesn't mention pause</h5>
-            <p>Pausing moves the renewal date, and the two lessons stay valid until the new date. The AI agent doesn't bring it up.</p>
-          </div>
-
           <h4 class="step">What the articles say</h4>
           <blockquote class="article">
             <p class="mini">The article says</p>
@@ -277,7 +250,7 @@
     <div class="summary">
       <div class="sum-said"><p class="mini">Where it goes wrong</p><p>"Here's how to request it: Open the Preply homepage and start a chat via the ? icon, or in the app go to Profile → Help → Customer support."</p></div>
       <div class="sum-why"><p class="mini">Why it's a problem</p><p>The learner already said they were charged yesterday and haven't booked any lessons. The AI agent tells them to open the support chat they're already in, and doesn't say they have to cancel to get the refund.</p></div>
-      <div class="sum-move"><p class="mini">What this could change (my guess)</p><p>Fewer repeat chats and chargebacks on refund requests, and shorter handling time, because the agent gets the charge date, lesson use and cancel status up front.</p></div>
+      <div class="sum-move"><p class="mini">What this could change</p><p>Fewer repeat chats and chargebacks on refund requests, and shorter handling time, because the agent gets the charge date, lesson use and cancel status up front.</p></div>
     </div>
 
     <div class="case-body">
@@ -312,19 +285,9 @@
     </div>
 
     <details class="more">
-      <summary>More detail: every problem, the article quotes and how I'd check the fix</summary>
+      <summary>Article quotes and how I'd check the fix</summary>
       <div class="more-body">
         <div class="more-col">
-          <h4 class="step warn">Why it's a problem</h4>
-          <div class="problem">
-            <h5>Tells them to contact support</h5>
-            <p>The learner already gave the two facts that matter: charged yesterday, no lessons booked. Instead of taking the request or passing it to an agent, the AI agent tells them to open the support chat they're already in.</p>
-          </div>
-          <div class="problem">
-            <h5>Doesn't say they need to cancel</h5>
-            <p>The article only allows a refund if the subscription is cancelled, and this learner forgot to cancel. The AI agent leaves that out. If they don't cancel, they may not get the refund, and they'll be charged again in 28 days.</p>
-          </div>
-
           <h4 class="step">What the articles say</h4>
           <blockquote class="article">
             <p class="mini">The article says</p>
@@ -362,7 +325,7 @@
     <div class="summary">
       <div class="sum-said"><p class="mini">Where it goes wrong</p><p>"However, you can also reschedule the lesson to another time instead of cancelling."</p></div>
       <div class="sum-why"><p class="mini">Why it's a problem</p><p>With less than 12 hours to go, the learner can't reschedule. Only the tutor can, if they both agree. The AI agent says the learner can and never tells them not to cancel, so they may lose the lesson.</p></div>
-      <div class="sum-move"><p class="mini">What this could change (my guess)</p><p>Fewer learners losing a lesson they could have moved, and fewer complaints about late cancellations.</p></div>
+      <div class="sum-move"><p class="mini">What this could change</p><p>Fewer learners losing a lesson they could have moved, and fewer complaints about late cancellations.</p></div>
     </div>
 
     <div class="case-body">
@@ -395,19 +358,9 @@
     </div>
 
     <details class="more">
-      <summary>More detail: every problem, the article quotes and how I'd check the fix</summary>
+      <summary>Article quotes and how I'd check the fix</summary>
       <div class="more-body">
         <div class="more-col">
-          <h4 class="step warn">Why it's a problem</h4>
-          <div class="problem">
-            <h5>Says the learner can reschedule</h5>
-            <p>With less than 12 hours to go, the learner can't reschedule. Only the tutor can, if they both agree. The AI agent mentions the tutor only as a condition in its last line, and never tells the learner not to cancel.</p>
-          </div>
-          <div class="problem">
-            <h5>Hedges a clear rule</h5>
-            <p>The AI agent first says a lesson cancelled under 12 hours is "considered consumed", then says "it may still be used up". The rule is clear: if they cancel now, they lose the lesson.</p>
-          </div>
-
           <h4 class="step">What the articles say</h4>
           <blockquote class="article">
             <p class="mini">The article says</p>
@@ -451,7 +404,7 @@
     <div class="summary">
       <div class="sum-said"><p class="mini">Where it goes wrong</p><p>"The fastest way is to withdraw from your Preply balance using the payout method you choose (Wise, Payoneer, PayPal, or Skrill)."</p></div>
       <div class="sum-why"><p class="mini">Why it's a problem</p><p>The tutor asked about the fastest way, the fee and the timing. The AI agent gave no fees, didn't say that no method pays out in UAH, and answered the rest in general terms instead of saying it doesn't know.</p></div>
-      <div class="sum-move"><p class="mini">What this could change (my guess)</p><p>Fin resolves more payout questions without an agent, and fewer tutors come back about fees or currency. Timing questions would still need an agent until the payments team adds the times.</p></div>
+      <div class="sum-move"><p class="mini">What this could change</p><p>Fin resolves more payout questions without an agent, and fewer tutors come back about fees or currency. Timing questions would still need an agent until the payments team adds the times.</p></div>
     </div>
 
     <div class="case-body">
@@ -490,23 +443,9 @@ Skrill: 1%</p>
     </div>
 
     <details class="more">
-      <summary>More detail: every problem, the article quotes and how I'd check the fix</summary>
+      <summary>Article quotes and how I'd check the fix</summary>
       <div class="more-body">
         <div class="more-col">
-          <h4 class="step warn">Why it's a problem</h4>
-          <div class="problem">
-            <h5>Doesn't give the fees or say what it doesn't know</h5>
-            <p>The fees are in the Help Center, but the AI agent didn't find them. No article says which method is fastest or how long a payout takes. Instead of saying it doesn't know, it answered in general terms.</p>
-          </div>
-          <div class="problem">
-            <h5>Leaves out the Ukraine details</h5>
-            <p>No method pays out in UAH. Bank transfer isn't offered in Ukraine, Wise doesn't support UAH, and PayPal, Payoneer and Skrill pay in USD. The AI agent lists Wise without mentioning this.</p>
-          </div>
-          <div class="problem">
-            <h5>Mentions sources the customer can't see</h5>
-            <p>"Preply does not charge a fee mentioned here" refers to the AI agent's own sources. The customer can't see them, and those articles don't list any fees anyway.</p>
-          </div>
-
           <h4 class="step">What the articles say</h4>
           <div class="finding">
             <p class="mini">What I found</p>
@@ -540,7 +479,6 @@ Skrill: 1%</p>
 
     <!-- ============ PATTERNS AND ISSUES ============ -->
   <section id="patterns" class="section-intro">
-    <p class="eyebrow">What I'd change</p>
     <h2>Five patterns and one issue in the 11 answers</h2>
     <p class="lead">A pattern is something I saw in at least two answers, an issue is something I saw once. Each card says where I'd fix it: in a Help Center article, a Fin snippet or Fin Guidance.</p>
   </section>
@@ -579,7 +517,7 @@ Skrill: 1%</p>
       <h3>Didn't hand over to a person, even with a charge due the next morning</h3>
       <div class="fix">
         <p class="mini">What I'd do</p>
-        <p>Set handoff triggers for billing in under 24 hours, refund requests and double charges, and check them against a fixed set of test questions.</p>
+        <p>Hand over to an agent when a charge is less than 24 hours away or someone asks to refund a specific charge. Fin asks for the charge date and lesson use first, so the agent doesn't have to. I'd rerun my test questions to check it.</p>
       </div>
     </article>
     <article class="card pattern">
@@ -604,7 +542,6 @@ Skrill: 1%</p>
 
   <!-- ============ ALL 11 ANSWERS ============ -->
   <section id="all-answers" class="section-intro">
-    <p class="eyebrow">All answers</p>
     <h2>All 11 answers</h2>
     <p class="lead">The five cases above come from this list. Here's every answer with my verdict and one line on why. The full conversation, with the articles the AI agent cited, is in the transcript.</p>
   </section>
@@ -629,6 +566,14 @@ Skrill: 1%</p>
     </table>
   </details>
   <p class="download-row"><a class="download" href="../preply/transcript.txt" download="preply-ai-agent-transcript.txt">Download full transcript (.txt)</a></p>
+
+
+  <!-- ============ PORTFOLIO LINK ============ -->
+  <section class="card cta">
+    <h2>More of my work</h2>
+    <p>My portfolio has case studies on UX writing and content design.</p>
+    <a class="cta-button" href="/">Go to bodyan.top</a>
+  </section>
 
 </main>
 

@@ -32,3 +32,19 @@
 @media (min-width: 1100px) {
   .more-body { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); column-gap: 48px; }
 }
+
+/* one row of six numbers, three method items */
+@media (min-width: 1101px) {
+  .draft .numbers { grid-template-columns: repeat(6, 1fr); }
+  .draft .method { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* link to the portfolio at the bottom */
+.cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; }
+.cta h2 { font-size: 22px; flex-basis: 100%; }
+.cta p { color: var(--muted); flex: 1 1 320px; }
+.cta-button {
+  display: inline-block; padding: 12px 20px; border-radius: 10px;
+  background: var(--accent); color: #fff; font-weight: 600; font-size: 15px;
+}
+.cta-button:hover { text-decoration: none; opacity: .9; }
