@@ -149,3 +149,12 @@ figcaption b { color: var(--ink); }
   .foot { padding: 0 20px 40px; }
 }
 @media (max-width: 420px) { .topbar .name { display: none; } .rule { grid-template-columns: 1fr; } }
+
+/* ---------- way back to the home page ---------- */
+.topbar .back { color: var(--accent); font-size: 14px; white-space: nowrap; text-decoration: none; padding: 8px 0; }
+.topbar .back:hover { text-decoration: underline; text-underline-offset: 4px; }
+.topbar .name { margin-right: auto; padding-left: 16px; border-left: 1px solid var(--line); }
+.topbar nav a { white-space: nowrap; }
+@media (max-width: 720px) { .topbar .name { display: none; } }
+@media (max-width: 480px) { .topbar nav a[href="#overview"] { display: none; } }
+.foot .home { margin-bottom: 18px; font-size: 15px; font-weight: 600; }
