@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raif support chat teardown</title>
+<meta name="claude:search" content="A portfolio case study, or UX teardown, of a bank support chat, with an English and Ukrainian switch. It opens with a bar of 17 minutes split into finding the reason and being offered loans, then shows redacted chat screenshots with numbered highlights, rewritten support replies and a four-part rule for selling in support.">
+<meta name="robots" content="noindex">
+<meta name="description" content="I asked my bank why a transfer failed and got pitched two loans. Annotated screenshots and rewritten replies.">
+<meta property="og:title" content="I asked why my transfer failed and got pitched two loans">
+<meta property="og:description" content="A bank support chat, minute by minute, and what I'd write instead. In English and Ukrainian.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://bodyan.top/raif/">
+<meta property="og:image" content="https://bodyan.top/raif/img/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Language: #ua or #en in the link wins, then the reader's last choice, then English.
+  // Links use #ua. In the code the language is "uk", the standard code that browsers and screen readers expect.
+  var setLang = function (l) {
+    document.documentElement.lang = l;
+    document.title = l === 'uk' ? 'Розбір чату підтримки Райфу' : 'Raif support chat teardown';
+    document.querySelectorAll('[data-set]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.set === l); });
+    document.querySelectorAll('img[data-uk]').forEach(function (i) { i.dataset.en = i.dataset.en || i.alt; i.alt = i.dataset[l]; });
+  };
+  var pickLang = function () {
+    var h = location.hash.slice(1).replace('ua', 'uk'), saved = null;
+    try { saved = localStorage.getItem('raif-lang'); } catch (e) {}
+    return h === 'uk' || h === 'en' ? h : (saved === 'uk' ? 'uk' : 'en');
+  };
+  setLang(pickLang());
+</script>
+</head>
+<body>
+
+<!--
+  How to edit: every text is here twice, once with lang="en" and once with lang="uk".
+  The switch in the top bar shows one language and hides the other.
+  A link that opens in Ukrainian ends with #ua, for example bodyan.top/raif/#ua
+-->
+
+<header class="topbar">
+  <a class="name" href="https://bodyan.top/">Bohdan Kryvenko</a>
+  <nav>
+    <a href="#chat"><span lang="en">Chat</span><span lang="uk">Чат</span></a>
+    <a href="#rule"><span lang="en">Rule</span><span lang="uk">Правило</span></a>
+    <span class="switch" role="group" aria-label="Language, мова">
+      <button type="button" data-set="en" aria-pressed="true">EN</button>
+      <button type="button" data-set="uk" aria-pressed="false">UA</button>
+    </span>
+  </nav>
+</header>
+
+<main class="page">
+
+  <!-- ============ HERO + 17 MINUTES ============ -->
+  <section class="card hero">
+    <div class="top">
+      <div>
+        <p class="eyebrow" lang="en">Raiffeisen Bank Ukraine, in-app support chat, December 2026</p>
+    <p class="eyebrow" lang="uk">Райффайзен Банк, чат підтримки в застосунку, грудень 2026</p>
+        <h1 lang="en">I asked why my transfer failed and got pitched two loans</h1>
+    <h1 lang="uk">Я спитав, чому не проходить переказ, а&nbsp;мені запропонували два кредити</h1>
+        <p class="lead" lang="en">The way out was described on the bank's own website. Here's how a 17-minute support chat missed it, and what I'd write instead.</p>
+    <p class="lead" lang="uk">Вихід був описаний на сайті самого банку. Показую, як підтримка за 17 хвилин до нього не дійшла і що написав би я.</p>
+      </div>
+      <figure class="quote" lang="en">
+        <p class="q-me">No, but thank you for the offer</p>
+        <p class="q-bank"><span>I understand your decision.</span> <b>But</b> surely you agree that prices, sadly, don't stand still?</p>
+      </figure>
+    <figure class="quote" lang="uk">
+        <p class="q-me">ні, але дякую за пропозицію</p>
+        <p class="q-bank"><span>Розумію Ваше рішення.</span> <b>Але</b> погодьтесь, що ціни, на&nbsp;жаль, не&nbsp;стоять на&nbsp;місці?</p>
+      </figure>
+    </div>
+
+    <!-- One cell is one minute: 18:39 to 18:47 finding out why, 18:49 to 18:56 loan offers -->
+    <div class="time">
+      <p class="total"><span lang="en">17 minutes in the chat</span><span lang="uk">17 хвилин у чаті</span></p>
+      <div class="part why">
+        <div class="cells" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p lang="en"><b>8 min</b>to find out why my transfer failed</p>
+        <p lang="uk"><b>8 хв</b>щоб дізнатися, чому не проходить переказ</p>
+      </div>
+      <div class="part gap"><div class="cells" aria-hidden="true"><i></i><i></i></div></div>
+      <div class="part loan">
+        <div class="cells" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p lang="en"><b>7 min</b>of loan offers</p>
+        <p lang="uk"><b>7 хв</b>пропозицій узяти кредит</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 1. SAME ANSWER ============ -->
+  <section class="card moment" id="chat">
+    <h2 lang="en">I asked three ways and got one answer</h2>
+    <h2 lang="uk">Спитав тричі, а відповідь одна</h2>
+    <p class="say" lang="en">Rea, the AI assistant, gave me the same link three times. It left the app and opened the government services portal, with no word on what I was supposed to update. I never changed anything, and the operator later saw my data as up to date.</p>
+    <p class="say" lang="uk">ШІ-асистентка Рея тричі дала те саме посилання. Воно вело із застосунку на портал державних послуг, а що саме там оновити, вона не пояснила. Я нічого не змінював, а операторка згодом написала, що дані оновлено.</p>
+    <div class="shots">
+      <figure><a class="shot" href="img/01-rea-1840.png" target="_blank" rel="noopener"><img src="img/01-rea-1840.png" width="553" height="488" alt="Chat screenshot, 18:40" data-uk="Скріншот чату, 18:40"><span class="hl" style="top:54.1%;left:24.2%;width:57%;height:18.9%"></span></a><figcaption lang="en"><b>18:40.</b> “I can't transfer money to my card at another bank”</figcaption>
+    <figcaption lang="uk"><b>18:40.</b> Описую проблему</figcaption></figure>
+      <figure><a class="shot" href="img/02-rea-1843.png" target="_blank" rel="noopener"><img src="img/02-rea-1843.png" width="553" height="488" alt="Chat screenshot, 18:43" data-uk="Скріншот чату, 18:43"><span class="hl" style="top:61.1%;left:24.2%;width:57%;height:18.9%"></span></a><figcaption lang="en"><b>18:43.</b> “What exactly do I update? It's sending me to a business registration form”</figcaption>
+    <figcaption lang="uk"><b>18:43.</b> Питаю, що саме оновити</figcaption></figure>
+      <figure><a class="shot" href="img/03-rea-1843-again.png" target="_blank" rel="noopener"><img src="img/03-rea-1843-again.png" width="553" height="488" alt="Chat screenshot, also 18:43" data-uk="Скріншот чату, знову 18:43"><span class="hl" style="top:41.2%;left:24.2%;width:57%;height:18.9%"></span></a><figcaption lang="en"><b>18:43 again.</b> “OK, but what exactly do I update”</figcaption>
+    <figcaption lang="uk"><b>Знову 18:43.</b> Питаю ще раз</figcaption></figure>
+    </div>
+    <div class="rewrite" lang="en">
+        <span class="tag">My rewrite, for when the assistant can't see the reason</span>
+        <p>I can't see why the bank declined the transfer. I'm passing this chat to an operator with your question, so you won't need to repeat it.</p>
+      </div>
+      <div class="rewrite" lang="uk">
+        <span class="tag">Як написав би я, якщо асистентка не бачить причини</span>
+        <p>Я не бачу, чому банк відхилив переказ. Передаю чат оператору разом із вашим питанням, повторювати його не доведеться.</p>
+      </div>
+  </section>
+
+  <!-- ============ 2. MISSING NUMBER ============ -->
+  <section class="card moment two">
+    <a class="shot" href="img/04-limit.png" target="_blank" rel="noopener"><img src="img/04-limit.png" width="553" height="957" loading="lazy" alt="Chat screenshot: the operator explains the transfer limit" data-uk="Скріншот чату: операторка пояснює ліміт на перекази">
+      <span class="hl" style="top:6.1%;left:24.4%;width:17.6%;height:3.1%"></span><span class="pin" style="top:6%">1</span>
+      <span class="hl" style="top:23.1%;left:24.2%;width:63.5%;height:6.1%"></span><span class="pin" style="top:24%">2</span>
+      <span class="hl" style="top:50.1%;left:24.2%;width:64.5%;height:6.6%"></span><span class="pin" style="top:51.3%">3</span>
+      <span class="hl" style="top:70.4%;left:24.2%;width:64.5%;height:6.4%"></span><span class="pin" style="top:71.5%">4</span>
+    </a>
+    <div class="col">
+      <h2 lang="en">The right answer, minus the useful part</h2>
+    <h2 lang="uk">Причину назвали, а головного не сказали</h2>
+      <ol class="pins" lang="en">
+        <li><span><b>“Dmytro, thank you for your concern!”</b>I'm Bohdan.</span></li>
+        <li><span><b>“The transfer limit is exceeded.”</b>This is the real reason, on my third try.</span></li>
+        <li><span><b>“This month you've already sent [covered].”</b>That was less than the limit, so “exceeded” made no sense until I did the maths.</span></li>
+        <li><span><b>“You'd need to provide additional documents.”</b>Which ones, and how long it takes, is behind a link.</span></li>
+      </ol>
+    <ol class="pins" lang="uk">
+        <li><span><b>«Дмитре, дякую за турботу!»</b>Я Богдан.</span></li>
+        <li><span><b>«Перевищено ліміт на перекази»</b>Це і є причина. Дізнався з третьої спроби.</span></li>
+        <li><span><b>«Ви вже провели перекази на загальну суму [закрито]»</b>Це менше за ліміт, тож до чого тут «перевищено», довелося рахувати самому.</span></li>
+        <li><span><b>«Варто буде надати додаткові документи»</b>Які саме і скільки чекати, треба шукати за посиланням.</span></li>
+      </ol>
+      <div class="limit" lang="en">
+        <p>Monthly limit: 100,000 UAH</p>
+        <div class="sent"><b>Already sent</b>She told me</div>
+        <div class="left"><b>Still available</b>She didn't</div>
+        <small>Not to scale.</small>
+      </div>
+    <div class="limit" lang="uk">
+        <p>Ліміт на місяць: 100 000 грн</p>
+        <div class="sent"><b>Уже переказано</b>Сказали</div>
+        <div class="left"><b>Ще можна</b>Не сказали</div>
+        <small>Пропорції умовні.</small>
+      </div>
+      <div class="rewrite" lang="en">
+        <span class="tag">My rewrite</span>
+        <p>Bohdan, this transfer would take you over the monthly limit of 100,000 UAH. You can still send [remaining] UAH this month and the rest from 1&nbsp;January.</p>
+      </div>
+      <div class="rewrite" lang="uk">
+        <span class="tag">Як написав би я</span>
+        <p>Богдане, цей переказ перевищив би місячний ліміт у 100 000 грн. До кінця місяця можна переказати ще [залишок] грн, решту з&nbsp;1&nbsp;січня.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3. UNCORRECTED ASSUMPTION ============ -->
+  <section class="card moment two">
+    <a class="shot" href="img/05-documents.png" target="_blank" rel="noopener"><img src="img/05-documents.png" width="553" height="705" loading="lazy" alt="Chat screenshot: I say paperwork would take longer than waiting, the operator agrees" data-uk="Скріншот чату: я пишу, що документи довше оформлювати, ніж чекати, операторка погоджується">
+      <span class="hl on-yellow" style="top:22.2%;left:9.4%;width:68.5%;height:13.8%"></span><span class="pin" style="top:27%;left:80%">1</span>
+      <span class="hl" style="top:73.8%;left:24.2%;width:62.5%;height:4.8%"></span><span class="pin" style="top:73.6%">2</span>
+    </a>
+    <div class="col">
+      <h2 lang="en">I got it wrong and nobody corrected me</h2>
+    <h2 lang="uk">Я помилився, і ніхто мене не поправив</h2>
+      <ol class="pins" lang="en">
+        <li><span><b>“I think the paperwork will take longer than waiting a few days.”</b>I was guessing.</span></li>
+        <li><span><b>“OK, the limit resets on 01.01.”</b>Then she asks about the loan again.</span></li>
+      </ol>
+    <ol class="pins" lang="uk">
+        <li><span><b>«Думаю оформлення документів займе більше часу ніж почекати декілька днів»</b>Це був мій здогад.</span></li>
+        <li><span><b>«Добре, ліміт оновиться 01.01»</b>І одразу знову про кредит.</span></li>
+      </ol>
+      <div class="facts" lang="en">
+        <p>What the page she had linked says about raising the limit</p>
+        <div><b>1</b>income document</div>
+        <div><b>1</b>working day for an answer</div>
+        <p><a href="https://raiffeisen.ua/news/limit-dlya-kartkovih-perekaziv-fizosib-pochne-diyati-z-1-zhovtnya-2119" target="_blank" rel="noopener">raiffeisen.ua, checked 28&nbsp;December&nbsp;2026</a></p>
+      </div>
+    <div class="facts" lang="uk">
+        <p>Що про підняття ліміту написано за її ж посиланням</p>
+        <div><b>1</b>документ про дохід</div>
+        <div><b>1</b>робочий день на відповідь</div>
+        <p><a href="https://raiffeisen.ua/news/limit-dlya-kartkovih-perekaziv-fizosib-pochne-diyati-z-1-zhovtnya-2119" target="_blank" rel="noopener">raiffeisen.ua, перевірено 28&nbsp;грудня&nbsp;2026</a></p>
+      </div>
+      <div class="rewrite" lang="en">
+        <span class="tag">My rewrite</span>
+        <p>It may be quicker: you need one income document, and the bank replies within one working day. Shall I explain how to submit it?</p>
+      </div>
+      <div class="rewrite" lang="uk">
+        <span class="tag">Як написав би я</span>
+        <p>Може вийти швидше: потрібен один документ, наприклад довідка ОК-7 з Дії, і банк відповідає протягом робочого дня. Пояснити, як подати?</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4. LOAN ============ -->
+  <section class="card moment">
+    <h2 lang="en">I couldn't move my own money, so they offered me theirs</h2>
+    <h2 lang="uk">Я не міг переказати свої гроші, тож мені запропонували чужі</h2>
+    <p class="say" lang="en">The bank's own limit became a reason to borrow. When I said no, rising prices became the next one. In <a href="https://bodyan.top/" target="_blank" rel="noopener">Trust by design</a> I call this manufactured anxiety: raising a worry to sell the thing that calms it.</p>
+    <p class="say" lang="uk">Ліміт самого банку став приводом узяти кредит. Коли я відмовився, приводом стали ціни. У кейсі <a href="https://bodyan.top/" target="_blank" rel="noopener">Trust by design</a> я пишу про цей прийом: спершу людину лякають, а потім продають їй спокій.</p>
+    <div class="shots pair">
+      <figure><a class="shot" href="img/06-loan-1849.png" target="_blank" rel="noopener"><img src="img/06-loan-1849.png" width="553" height="964" loading="lazy" alt="Chat screenshot, 18:49: the first loan offer" data-uk="Скріншот чату, 18:49: перша пропозиція кредиту">
+        <span class="hl" style="top:2.9%;left:24.2%;width:61%;height:13.4%"></span><span class="pin" style="top:7.8%">1</span>
+        <span class="hl" style="top:29.8%;left:24.2%;width:50%;height:6.3%"></span><span class="pin" style="top:31%">2</span>
+        <span class="hl" style="top:93.6%;left:24.2%;width:53.5%;height:6.2%"></span><span class="pin" style="top:94.6%">3</span></a>
+        <figcaption lang="en"><b>18:49.</b> The first offer. The message goes on for another screen.</figcaption>
+    <figcaption lang="uk"><b>18:49.</b> Перша пропозиція. Повідомлення тягнеться ще на екран.</figcaption></figure>
+      <figure><a class="shot" href="img/07-prices-1856.png" target="_blank" rel="noopener"><img src="img/07-prices-1856.png" width="553" height="898" loading="lazy" alt="Chat screenshot, 18:56: the third offer, after I said no" data-uk="Скріншот чату, 18:56: третя пропозиція після відмови">
+        <span class="hl" style="top:21.7%;left:24.2%;width:62%;height:10.8%"></span><span class="pin" style="top:25.6%">4</span>
+        <span class="hl" style="top:54.2%;left:24.2%;width:63%;height:6.8%"></span><span class="pin" style="top:56.2%">5</span></a>
+        <figcaption lang="en"><b>18:56.</b> The third offer, a minute after “no, but thank you for the offer”.</figcaption>
+    <figcaption lang="uk"><b>18:56.</b> Третя пропозиція, за хвилину після «ні, але дякую».</figcaption></figure>
+    </div>
+    <div class="ends">
+      <ol class="pins" lang="en">
+        <li><span><b>“When limits stop some transfers, you have to put off some spending.”</b>My problem, as the opening line of an ad.</span></li>
+        <li><span><b>“Credit card, up to 500,000 UAH.”</b></span></li>
+        <li><span><b>“Cash loan, up to 500,000 UAH.”</b>The same message says a push notification to apply has already been sent.</span></li>
+      </ol>
+    <ol class="pins" lang="uk">
+        <li><span><b>«Коли через ліміти не всі перекази проходять одразу, частину витрат доводиться відкладати»</b>Моя проблема стала першим рядком реклами.</span></li>
+        <li><span><b>Кредитка до 500 000 грн</b></span></li>
+        <li><span><b>Готівковий кредит, ще до 500&nbsp;000&nbsp;грн</b>У цьому ж повідомленні пишуть, що пуш для оформлення вже надіслали.</span></li>
+      </ol>
+      <div class="two-notes">
+        <ol class="pins" style="--from:3" lang="en">
+          <li><span><b>“I understand your decision. But surely you agree that prices, sadly, don't stand still?”</b></span></li>
+          <li><span><b>“…risk paying more tomorrow.”</b></span></li>
+        </ol>
+    <ol class="pins" style="--from:3" lang="uk">
+        <li><span><b>«Розумію Ваше рішення. Але погодьтесь, що ціни, на жаль, не стоять на місці?»</b></span></li>
+        <li><span><b>«…ризикувати заплатити більше завтра»</b></span></li>
+      </ol>
+        <div class="rewrite after" lang="en">
+        <span class="tag">My rewrite, after a “no”</span>
+        <p>Understood. Your limit resets on 1&nbsp;January. Happy holidays!</p>
+      </div>
+      <div class="rewrite after" lang="uk">
+        <span class="tag">Як написав би я після «ні»</span>
+        <p>Зрозуміла. Ліміт оновиться 1&nbsp;січня. Гарних свят!</p>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RULE ============ -->
+  <section class="card moment" id="rule">
+    <h2 lang="en">When I'd let support sell</h2>
+    <h2 lang="uk">Коли підтримці можна продавати</h2>
+    <ol class="rule" lang="en">
+      <li><b>The customer says the problem is solved</b><span>The offer came before I'd replied to the explanation</span></li>
+      <li><b>The offer fixes that same problem</b><span>I needed to move my own money</span></li>
+      <li><b>Nothing starts until they agree</b><span>The push to apply went out with the first offer</span></li>
+      <li><b>One “no” ends it</b><span>The next offer came a minute later</span></li>
+    </ol>
+    <ol class="rule" lang="uk">
+      <li><b>Клієнт підтвердив, що проблему вирішено</b><span>Кредит запропонували раніше, ніж я відповів</span></li>
+      <li><b>Пропозиція вирішує саме цю проблему</b><span>Мені треба було переказати свої гроші</span></li>
+      <li><b>Без згоди нічого не запускають</b><span>Пуш для оформлення надіслали разом із першою пропозицією</span></li>
+      <li><b>Одне «ні» закриває тему</b><span>Наступна пропозиція прийшла за хвилину</span></li>
+    </ol>
+  </section>
+
+  <!-- ============ LIMITS + TEST ============ -->
+  <section class="card ends">
+    <div>
+      <h2 lang="en">What I can't tell from one chat</h2>
+    <h2 lang="uk">Чого з одного чату не видно</h2>
+      <ul lang="en">
+        <li>How often this happens.</li>
+        <li>Whether the operator was a person with templates or a second AI. Rea is labelled as AI, the operator isn't labelled.</li>
+        <li>What the assistant can see about a declined transfer.</li>
+      </ul>
+    <ul lang="uk">
+        <li>Як часто таке трапляється.</li>
+        <li>Чи була операторка людиною з шаблонами, чи ще одним ШІ. Рея підписана як ШІ, операторка ніяк.</li>
+        <li>Що асистентка бачить про відхилений переказ.</li>
+      </ul>
+    </div>
+    <div>
+      <h2 lang="en">What I'd measure after the fix</h2>
+    <h2 lang="uk">Що я міряв би після змін</h2>
+      <ul lang="en">
+        <li>Chats where the customer explains the same problem twice.</li>
+        <li>Chats with an offer before the problem is confirmed solved.</li>
+        <li>Sales made after a first “no”, next to complaints from the same chats.</li>
+      </ul>
+    <ul lang="uk">
+        <li>Чати, де клієнт двічі пояснює ту саму проблему.</li>
+        <li>Чати, де щось продають до того, як проблему вирішено.</li>
+        <li>Продажі після першого «ні» поруч зі скаргами з тих самих чатів.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot small"><p lang="en">Screenshots are from my own chat. I cropped them and covered the operator's name and the amount I'd sent. The chat was in Ukrainian, and the translations are mine.</p>
+    <p lang="uk">Скріншоти з мого власного чату. Я обрізав їх і закрив ім'я операторки та суму переказів.</p></footer>
+
+<script>
+{
+  setLang(pickLang());
+  document.querySelectorAll('[data-set]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      try { localStorage.setItem('raif-lang', b.dataset.set); } catch (e) {}
+      setLang(b.dataset.set);
+      location.replace(b.dataset.set === 'uk' ? '#ua' : '#en');
+    });
+  });
+  addEventListener('hashchange', function () {
+    var h = location.hash.slice(1).replace('ua', 'uk');
+    if (h === 'uk' || h === 'en') setLang(h);
+  });
+}
+</script>
+</body>
+</html>
