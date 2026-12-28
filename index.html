@@ -347,7 +347,13 @@
   .stat-note { font-size:13px; color:var(--muted); }
   @media (max-width:760px){ .sc-row { grid-template-columns:52px 1fr; } .sc-n { grid-column:2; } .sc-boxes i { width:17px; height:17px; } }
   .audit-link { display:inline-block; margin-top:22px; font-family:var(--mono); font-size:14px; color:var(--accent); text-decoration:none; border-bottom:1px solid transparent; }
-  .audit-link:hover { border-color:currentColor; }
+  .audit-link:hover, .audit:hover .audit-link { border-color:currentColor; }
+  #audits { padding-top:20px; }
+  .audit { display:flex; flex-direction:column; align-items:flex-start; padding:28px 28px 30px; color:inherit; text-decoration:none; transition:border-color .2s; }
+  .audit:hover, .audit:focus-visible { border-color:var(--accent); }
+  .audit h2 { font-size:1.6rem; line-height:1.16; }
+  .audit p { margin-top:14px; font-size:16px; line-height:1.55; color:var(--muted); }
+  .audit .audit-link { margin-top:auto; padding-top:20px; }
 </style>
 
 </head>
@@ -844,14 +850,23 @@
     <p class="kicker">One line runs through all of it — the conversation, the promos, the paywall: a product built on hope can’t grow by spending users’ trust, and the honest choice should never be the harder one.</p>
   </section>
 
-  <!-- SIDE PROJECT: PREPLY AI AGENT AUDIT -->
-    <div class="zone-head"><span>Side project</span></div>
-  <section id="ai-agent-audit" class="reveal">
-    <div class="section-head">
-      <span class="eyebrow">Side project · AI support</span>
-      <h2>Auditing Preply's AI agent<span class="sub">I asked it 11 questions, then read the Help Center articles behind the answers. Here's where the answers fell short and what I'd change.</span></h2>
+  <!-- SIDE PROJECTS: AUDITS ON THEIR OWN PAGES -->
+    <div class="zone-head"><span>Side projects</span></div>
+  <section id="audits" class="reveal">
+    <div class="halves">
+      <a class="card audit" href="/raif/">
+        <span class="eyebrow">Audit · Bank support</span>
+        <h2>I asked why my transfer failed and got pitched two loans</h2>
+        <p>I went back through 17 minutes of my own support chat, marked where it broke and rewrote the replies. In English and Ukrainian.</p>
+        <span class="audit-link">Read the audit →</span>
+      </a>
+      <a class="card audit" id="ai-agent-audit" href="/preply/">
+        <span class="eyebrow">Audit · AI support</span>
+        <h2>Auditing Preply's AI agent</h2>
+        <p>I asked it 11 questions, then read the Help Center articles behind the answers. Here's where the answers fell short and what I'd change.</p>
+        <span class="audit-link">Read the audit →</span>
+      </a>
     </div>
-    <a class="audit-link" href="/preply/">Read the audit →</a>
   </section>
 
 
