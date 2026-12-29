@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copy governance system · Bohdan Kryvenko</title>
+<meta name="description" content="A closed loop from Figma to a living canon, with two tools and a source of truth that updates itself.">
+<meta property="og:title" content="Copy governance system · Bohdan Kryvenko">
+<meta property="og:description" content="A closed loop from Figma to a living canon, with two tools and a source of truth that updates itself.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="/site.css?v=1">
+</head>
+<body>
+<div class="page">
+  <header class="masthead">
+    <a class="back" href="/#cases">← All cases</a>
+    <a class="name" href="/">Bohdan Kryvenko</a>
+  </header>
+    <div class="scope">
+      <span class="scope-co">OBRIO (Genesis) · Nebula &amp; NebulaX</span>
+      <span class="scope-role">UX Writer &amp; Content Designer · 2025–26</span>
+    </div>
+  <section id="flagship">
+    <div class="section-head">
+      <span class="eyebrow">Flagship · System</span>
+      <h1 class="case-title">Copy governance system<span class="sub">A closed loop from Figma to a living canon — two tools with a self-updating source of truth between them.</span></h1>
+      <div class="flag-rule"></div>
+    </div>
+
+    <h3 style="margin-top:34px">The problem</h3>
+    <p class="tight">The product ships copy across three platforms from one Figma source that doubles as dev handoff. At ~1,600 strings, four things kept breaking:</p>
+    <ul class="problems">
+      <li><span class="k">Drift.</span> The same string worded differently across platforms; regressions reintroduced in new versions.</li>
+      <li><span class="k">Canon rot.</span> The voice &amp; tone guide lived in Notion as a doc nobody re-read; review decisions never made it back in.</li>
+      <li><span class="k">Bottleneck.</span> Every “is this on-brand?” routed through one writer. Copy QA didn’t scale past one person.</li>
+      <li><span class="k">No line on pressure.</span> Where persuasion ends and pressure begins got decided screen by screen, by whoever wrote it — nobody was tracking it as a class.</li>
+    </ul>
+
+    <h3 style="margin-top:40px">What I built</h3>
+    <div class="halves">
+      <div class="card">
+        <span class="tag">Deterministic · scale</span>
+        <h3>copy-parity<span class="role2">Node.js · Figma REST API</span></h3>
+        <div class="pipeline-chips">
+          <span class="chip">extract</span><span class="chip arrow">→</span>
+          <span class="chip">pair</span><span class="chip arrow">→</span>
+          <span class="chip">lint</span><span class="chip arrow">→</span>
+          <span class="chip">report</span><span class="chip arrow">→</span>
+          <span class="chip">comment</span>
+        </div>
+        <ul>
+          <li>Pulls every text node, pairs equivalents across platforms, lints each against <code>rules.yaml</code> — the copy canon <em>as code</em>, where adding a rule means one regex in a config file.</li>
+          <li>Posts findings back onto Figma frames as node-anchored comments. Read + comment only — never mutates the canvas.</li>
+          <li>Catches the machine-checkable class across 1,600+ strings in one pass: casing, broken tokens, drift, banned constructions.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag">Judgment · on-demand</span>
+        <h3>ux-copy-audit<span class="role2">AI skill · Notion via MCP</span></h3>
+        <div class="pipeline-chips">
+          <span class="chip">screenshot in</span><span class="chip arrow">→</span>
+          <span class="chip">check canon</span><span class="chip arrow">→</span>
+          <span class="chip">before/after out</span>
+        </div>
+        <ul>
+          <li>Anyone — PM, designer, writer — drops a screenshot or Figma frame. No briefing; the skill carries the context.</li>
+          <li>Reads the live authority stack from Notion: the <b>UX Copy Patterns</b> DB (<code>Status = Active</code>), tone-of-voice pillars, naming rules — then judges the screen against canon.</li>
+          <li>Returns a before/after with rationale. Approved calls <b>graduate back</b> into the Patterns DB and land in Field Notes with per-writer attribution.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="loop-wrap">
+      <div class="loop-title">How the loop closes</div>
+      <div class="loop">
+        <div class="step"><span class="dot">1</span><span class="lbl">Figma / screenshot</span><span class="sub">any surface</span></div>
+        <div class="conn">→</div>
+        <div class="step"><span class="dot">2</span><span class="lbl">Audit</span><span class="sub">regex + judgment</span></div>
+        <div class="conn">→</div>
+        <div class="step"><span class="dot">3</span><span class="lbl">Before / after</span><span class="sub">+ rationale</span></div>
+        <div class="conn">→</div>
+        <div class="step"><span class="dot">4</span><span class="lbl">Human approval</span><span class="sub">writer / PM</span></div>
+        <div class="conn">→</div>
+        <div class="step"><span class="dot">5</span><span class="lbl">Graduate to canon</span><span class="sub">Patterns DB</span></div>
+      </div>
+      <div class="loop-return">
+        <span class="rk">↩ feedback</span>
+        <span>Every approved decision sharpens the canon — so the next audit starts smarter. The canon lives as the system’s runtime state, kept current by every audit. And it’s team-scoped: multiple writers feed and draw from the same source.</span>
+      </div>
+    </div>
+
+    <h3 style="margin-top:44px">Impact</h3>
+    <div class="stats">
+      <div class="stat"><div class="n">1,600+</div><div class="d">copy changes triaged into a Notion review pipeline</div></div>
+      <div class="stat"><div class="n">Team</div><div class="d">standard for UX-copy audit — writer capacity removed as the bottleneck</div></div>
+      <div class="stat"><div class="n">30+</div><div class="d">high-stakes surfaces rewritten — monetization, error taxonomy, onboarding, the intake funnel</div></div>
+    </div>
+
+    <div class="kicker">I treat copy as an owned system — methodology, canon-as-code, tooling, and a feedback loop that keeps voice consistent at team scale.</div>
+    <p class="tight" style="color:var(--muted)">Next: merge the deterministic and judgment halves into one LLM-in-the-loop linter.</p>
+      <div class="pmatrix">
+        <div class="cap">A slice of the parity matrix — what <code>pair</code> + <code>lint</code> emit</div>
+        <div class="pmscroll">
+          <table class="pm">
+            <tr><th>Canon</th><th>iOS</th><th>Android</th><th>Web</th><th>Status</th></tr>
+            <tr><td class="s">Not now</td><td>Not now</td><td>Not now</td><td>Not now</td><td><span class="pstat ok">identical</span></td></tr>
+            <tr><td class="s">See psychics</td><td class="x">See psychic</td><td>See psychics</td><td>See psychics</td><td><span class="pstat warn">drift</span></td></tr>
+            <tr><td class="s">Chat longer and save</td><td class="x">Chat longer &amp; Save</td><td>Chat longer and save</td><td>Chat longer and save</td><td><span class="pstat warn">style</span></td></tr>
+            <tr><td class="s">Recommended for you</td><td class="x">Recomended for You</td><td class="x">Recomended for You</td><td class="miss">— missing</td><td><span class="pstat warn">typo · gap</span></td></tr>
+            <tr><td class="s">[Name]</td><td>[Name]</td><td class="x">[ExpertName]</td><td>[Name]</td><td><span class="pstat warn">token</span></td></tr>
+          </table>
+        </div>
+      </div>
+  
+      <h3 style="margin-top:46px">Caught as a pattern, fixed once</h3>
+      <p class="tight">The payoff, in one number. One unverifiable claim — <code>Voted most accurate</code> — had quietly shipped across the product:</p>
+      <div class="scale">
+        <div class="scale-head">
+          <div class="scale-stat"><span class="big">81</span>screens carried it</div>
+          <div class="scale-stat"><span class="big">6</span>surfaces</div>
+          <div class="scale-stat"><span class="big">1</span>ruling in the canon</div>
+        </div>
+        <div class="bars">
+          <div class="bar"><span class="bl">Chat flows</span><span class="bt" style="--v:100%"></span><span class="bn">33</span></div>
+          <div class="bar"><span class="bl">Premium hub</span><span class="bt" style="--v:51.5%"></span><span class="bn">17</span></div>
+          <div class="bar"><span class="bl">Calls</span><span class="bt" style="--v:48.5%"></span><span class="bn">16</span></div>
+          <div class="bar"><span class="bl">Membership</span><span class="bt" style="--v:27.3%"></span><span class="bn">9</span></div>
+          <div class="bar"><span class="bl">Catalogue</span><span class="bt" style="--v:12.1%"></span><span class="bn">4</span></div>
+          <div class="bar"><span class="bl">Post-chat</span><span class="bt" style="--v:6.1%"></span><span class="bn">2</span></div>
+        </div>
+        <p class="scale-cap"><b>One claim, shipped to 81 screens.</b> Plain text-similarity linting misses this class — it isn’t visible “drift,” it’s a canon issue. The system surfaced every instance; one ruling fixed them all.</p>
+      </div>
+  
+    <h3 style="margin-top:46px">What the linter clears</h3>
+    <p class="tight">A sample of the machine-checkable class the linter now clears on every run, so judgment goes to the calls that need it. Examples are illustrative.</p>
+    <div class="bonus">
+      <div class="btile"><div class="code"><span class="d">− [placeholder]</span><span class="i">+ Incorrect email or password. Please try again.</span></div><div class="cap">Dev placeholder text reaching a live error state.</div></div>
+      <div class="btile"><div class="code"><span class="d">− You need &gt;30 credits on the balance</span><span class="i">+ You need more than 30 credits in your balance</span></div><div class="cap">A math symbol in reader-facing paywall copy.</div></div>
+      <div class="btile"><div class="code"><span class="d">− Need an account? Sign up</span><span class="i">+ Already have an account? Log in</span></div><div class="cap">Backwards — the link sat on the Sign Up screen itself.</div></div>
+      <div class="btile"><div class="code"><span class="d">− We sent you an email instructions to reset your password</span><span class="i">+ We sent you an email with instructions to reset your password.</span></div><div class="cap">Password reset — a broken noun phrase.</div></div>
+      <div class="btile"><div class="code"><span class="d">− once or every time they\re available</span><span class="i">+ once or every time they’re available</span></div><div class="cap">An escaped backslash rendering as literal text.</div></div>
+      <div class="btile"><div class="code"><span class="d">− You can archive unnecessary chats!</span><span class="i">+ You can archive chats you don't need. Swipe left to try it.</span></div><div class="cap">Calling a user’s own chats “unnecessary” works against an empathetic voice.</div></div>
+    </div>
+  </section>
+
+  <nav class="next" aria-label="More cases">
+    <a class="next-case" href="/welcome-back/"><span>Next case</span><b>Getting returning users back in</b><i aria-hidden="true">→</i></a>
+    <a class="next-all" href="/#cases">← All cases</a>
+  </nav>
+  <footer>
+    <span>Bohdan Kryvenko</span>
+    <span>UX Writer &amp; Content Designer</span>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -16,7 +16,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <script>
   // Language: #ua or #en in the link wins, then the reader's last choice, then English.
   // Links use #ua. In the code the language is "uk", the standard code that browsers and screen readers expect.
@@ -43,7 +43,7 @@
 -->
 
 <header class="topbar">
-  <a class="back" href="/">← <span lang="en">All cases</span><span lang="uk">Усі кейси</span></a>
+  <a class="back" href="/#cases">← <span lang="en">All cases</span><span lang="uk">Усі кейси</span></a>
   <a class="name" href="/">Bohdan Kryvenko</a>
   <nav>
     <a href="#chat"><span lang="en">Chat</span><span lang="uk">Чат</span></a>
@@ -209,8 +209,8 @@
   <section class="card moment">
     <h2 lang="en">I couldn't move my own money, so they offered me theirs</h2>
     <h2 lang="uk">Я не міг переказати свої гроші, тож мені запропонували чужі</h2>
-    <p class="say" lang="en">The bank's own limit became a reason to borrow. When I said no, rising prices became the next one. In <a href="https://bodyan.top/" target="_blank" rel="noopener">Trust by design</a> I call this manufactured anxiety: raising a worry to sell the thing that calms it.</p>
-    <p class="say" lang="uk">Ліміт самого банку став приводом узяти кредит. Коли я відмовився, приводом стали ціни. У кейсі <a href="https://bodyan.top/" target="_blank" rel="noopener">Trust by design</a> я пишу про цей прийом: спершу людину лякають, а потім продають їй спокій.</p>
+    <p class="say" lang="en">The bank's own limit became a reason to borrow. When I said no, rising prices became the next one. In <a href="/trust/">Trust by design</a> I call this manufactured anxiety: raising a worry to sell the thing that calms it.</p>
+    <p class="say" lang="uk">Ліміт самого банку став приводом узяти кредит. Коли я відмовився, приводом стали ціни. У кейсі <a href="/trust/">Trust by design</a> я пишу про цей прийом: спершу людину лякають, а потім продають їй спокій.</p>
     <div class="shots pair">
       <figure><a class="shot" href="img/06-loan-1849.png" target="_blank" rel="noopener"><img src="img/06-loan-1849.png" width="553" height="964" loading="lazy" alt="Chat screenshot, 18:49: the first loan offer" data-uk="Скріншот чату, 18:49: перша пропозиція кредиту">
         <span class="hl" style="top:2.9%;left:24.2%;width:61%;height:13.4%"></span><span class="pin" style="top:7.8%">1</span>
@@ -305,11 +305,12 @@
       </ul>
     </div>
   </section>
+  <nav class="next" aria-label="More cases">
+    <a class="next-case" href="/preply/"><span><span lang="en">Next case</span><span lang="uk">Наступний кейс</span></span><b>Auditing Preply's AI agent</b><i aria-hidden="true">→</i></a>
+  </nav>
 </main>
 
-<footer class="foot small">
-  <p class="home"><a href="/"><span lang="en">← All cases on bodyan.top</span><span lang="uk">← Усі кейси на bodyan.top</span></a></p>
-  <p lang="en">Screenshots are from my own chat. I cropped them and covered the operator's name and the amount I'd sent. The chat was in Ukrainian, and the translations are mine.</p>
+<footer class="foot small"><p lang="en">Screenshots are from my own chat. I cropped them and covered the operator's name and the amount I'd sent. The chat was in Ukrainian, and the translations are mine.</p>
     <p lang="uk">Скріншоти з мого власного чату. Я обрізав їх і закрив ім'я операторки та суму переказів.</p></footer>
 
 <script>
